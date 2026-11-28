@@ -31,6 +31,10 @@ generate.py 收到后直接采用，之后每轮刷新（IPO 状态会变）。
   代码与上市日，用于核对 FinKit 的待上市上市日（HKEX 表只覆盖已上
   市，核不到待上市）；只验证不单独成条。介绍上市（如 01821 中旅港
   澳）FinKit 无条目，只进日志不建条目；已遞表 pipeline 表暂不解析。
+  2026-11-29 起兼作认购倍数后备：HKIPOx 403/缺失时，可認購/待上市
+  表的「預計孖展倍數」列顶替认购倍数（2026-11-24/25/26 三日逐日核
+  对与 HKIPOx 一致到 0.01x；只补 multiple，不补 grey/first_day；
+  来源记在 multiple_source）。
 - TradingView IPO Calendar 只作人工交叉验证，不接入。
 
 版权：只取招股事实（公司名、代码、价格区间、日期、保荐人）与链接，
@@ -305,13 +309,48 @@ def parse_vbkr_upcoming(body):
     return out
 
 
+def parse_vbkr_multiples(body):
+    """解析 vbkr 可認購/待上市表的「預計孖展倍數」列：返回 {code: '106.15x'}。
+
+    与 HKIPOx 认购倍数同一口径：2026-11-24/25/26 三日逐日核对，
+    03275 一致到 0.01x（21.74/21.73、48.86/48.85、约 75.9/75.9）。
+    只在 HKIPOx 取不到倍数时顶替（见 fetch_ipo_items）；'—'/空/0 值
+    归一化为缺失，不写出“认购约 0.0 倍”。"""
+    text = body.decode("utf-8", "ignore") if isinstance(body, bytes) else body
+    out = {}
+    for tb in re.findall(r"<table.*?</table>", text, re.S):
+        rows = re.findall(r"<tr.*?</tr>", tb, re.S)
+        if not rows:
+            continue
+        header = [_clean(c) for c in
+                  re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", rows[0], re.S)]
+        try:
+            ci = header.index("股票代碼")
+            mi = header.index("預計孖展倍數")
+        except ValueError:
+            continue
+        for row in rows[1:]:
+            cells = [_clean(c) for c in
+                     re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)]
+            if len(cells) <= max(ci, mi):
+                continue
+            code = re.sub(r"\D", "", cells[ci])
+            raw = cells[mi].replace("倍", "").strip()
+            m = re.match(r"^(\d+(?:\.\d+)?)$", raw)
+            if len(code) == 5 and m and float(m.group(1)) > 0:
+                out[code] = m.group(1) + "x"
+    return out
+
+
 def verify_vbkr(finkit_items):
     """用 vbkr 待上市表核对 FinKit 的待上市上市日；取不到时静默跳过。
     返回 (rows, matched, checked, extra_codes)：extra 为 vbkr 有、
     FinKit 快照里没有的代码（如介绍上市），只进日志不建条目。"""
     try:
         if "map" not in _VBKR_CACHE:
-            _VBKR_CACHE["map"] = parse_vbkr_upcoming(_http_get(VBKR_LIST))
+            body = _http_get(VBKR_LIST)
+            _VBKR_CACHE["map"] = parse_vbkr_upcoming(body)
+            _VBKR_CACHE["multiples"] = parse_vbkr_multiples(body)
         vbkr = _VBKR_CACHE["map"]
     except Exception:
         return 0, 0, 0, []
@@ -501,9 +540,20 @@ def fetch_ipo_items(src, now):
     # HKIPOx 补全：首日涨跌 / 暗盘涨跌 / 认购倍数按代码挂到条目上，
     # 只进内部字段（渲染层再决定是否展示），不改公开简介草稿。
     perf = _load_hkipox(today)
+    vbkr_mult = _VBKR_CACHE.get("multiples", {})
     for ipo, item in zip(raw, items):
         p = perf.get(ipo["code"])
         if p:
             item["hkipox"] = {"multiple": p["multiple"], "grey": p["grey"],
                               "first_day": p["first_day"]}
+        if vbkr_mult.get(ipo["code"]) and not (item.get("hkipox") or {}).get("multiple"):
+            # HKIPOx 403/缺失时用 vbkr 預計孖展倍數顶替认购倍数
+            # （同一口径，三日核对一致到 0.01x）；只补 multiple，
+            # 不补 grey/first_day；来源记在 multiple_source。
+            h = dict(item.get("hkipox") or {})
+            h["multiple"] = vbkr_mult[ipo["code"]]
+            h["multiple_source"] = "vbkr"
+            item["hkipox"] = h
+            print("multiple fallback vbkr: %s %s"
+                  % (ipo["code"], vbkr_mult[ipo["code"]]))
     return items

@@ -5,7 +5,7 @@
  "date": "November 29, 2026",
  "date_iso": "2026-11-29",
  "issue": 1,
- "generated_at": "2026-11-28T22:21:36.245047+00:00",
+ "generated_at": "2026-11-28T23:33:32.466631+00:00",
  "summary": "14 items collected in the past 30 days, 10 picks (Subscribing 3, Debut 7). Headline: Changzhou Microintelligence Co., Ltd. (03275).",
  "items": [
   {
@@ -16,7 +16,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-03T16:00:00+00:00",
    "en_title": "Changzhou Microintelligence Co., Ltd. (03275)",
-   "en_oneliner": "Robotics firm Microintelligence relaunched its offering on 23 November at HK$12.07-15.69, with subscriptions open 23 November to 1 December and listing on 4 December; it withdrew its October attempt and now seeks up to about HK$585 million. Oversubscribed about 106.14 times.",
+   "en_oneliner": "Robotics firm Microintelligence relaunched its offering on 23 November at HK$12.07-15.69, with subscriptions open 23 November to 1 December and listing on 4 December; it withdrew its October attempt and now seeks up to about HK$585 million. Oversubscribed about 106.15 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -27,9 +27,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 258.9,
+   "hot_score": 256.0,
    "prev_rank": 3,
-   "prev_hot_score": 261.3
+   "prev_hot_score": 256.5
   },
   {
    "id": "ef666146dabcc186892ac0c420e67eb47f6488dd",
@@ -39,7 +39,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-06T16:00:00+00:00",
    "en_title": "SSI New Material (Zhenjiang) Co., Ltd. (03707)",
-   "en_oneliner": "New materials company SSI New Material is taking subscriptions from 27 November to 2 December, with an offer price of HK$6.00 to HK$7.00, and lists on 7 December. Oversubscribed about 5.43 times.",
+   "en_oneliner": "New materials company SSI New Material is taking subscriptions from 27 November to 2 December, with an offer price of HK$6.00 to HK$7.00, and lists on 7 December. Oversubscribed about 5.44 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -51,9 +51,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 505.6,
+   "hot_score": 500.0,
    "prev_rank": 1,
-   "prev_hot_score": 510.4
+   "prev_hot_score": 501.0
   },
   {
    "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
@@ -75,9 +75,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 505.6,
+   "hot_score": 500.0,
    "prev_rank": 2,
-   "prev_hot_score": 510.4
+   "prev_hot_score": 501.0
   },
   {
    "id": "876e3441adc79ae23f60d8cce20951343453dd4c",
@@ -100,9 +100,9 @@
    "reason": "Covers Sponsor and Listing · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 21.6,
+   "hot_score": 21.4,
    "prev_rank": 4,
-   "prev_hot_score": 21.8
+   "prev_hot_score": 21.4
   },
   {
    "id": "d93affadd1577efbed12c990e9f64a63181dd15e",
