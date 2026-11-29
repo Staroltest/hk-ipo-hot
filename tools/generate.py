@@ -4264,7 +4264,38 @@ def main():
                     old["title"] = it["title"]
                     old["summary"] = it["summary"]
                     if it.get("hkipox"):
-                        old["hkipox"] = it["hkipox"]
+                        # 按字段合并，不 whole-dict 覆盖：HKIPOx 403 时新抓的
+                        # hkipox 是 vbkr 回退值（multiple_source='vbkr'），
+                        # 它比已存的 HKIPOx 值旧（vbkr 滞后），直接覆盖会把
+                        # 站上的倍数打回旧值（2026-11-30 01:51 轮：
+                        # 115.78/8.23/2.22x 被 112.37/6.82/1.83x 覆盖）。
+                        # 认购倍数在招股期内只涨不跌，所以 vbkr 回退值只有
+                        # 在无已存值、或数值更高时才采用；HKIPOx 新值永远赢。
+                        # grey/first_day 新值有就刷新，没有就保留已存值。
+                        fresh = it["hkipox"]
+                        merged = dict(old.get("hkipox") or {})
+                        for _k in ("grey", "first_day"):
+                            if fresh.get(_k) is not None:
+                                merged[_k] = fresh[_k]
+                        if fresh.get("multiple") is not None:
+                            _old_m = (old.get("hkipox") or {}).get("multiple")
+                            if (fresh.get("multiple_source") == "vbkr"
+                                    and _old_m):
+                                try:
+                                    _f = float(str(fresh["multiple"]).rstrip("x"))
+                                    _o = float(str(_old_m).rstrip("x"))
+                                except ValueError:
+                                    _f = _o = 0.0
+                                if _f > _o:
+                                    merged["multiple"] = fresh["multiple"]
+                                    merged["multiple_source"] = "vbkr"
+                            else:
+                                merged["multiple"] = fresh["multiple"]
+                                if fresh.get("multiple_source"):
+                                    merged["multiple_source"] = fresh["multiple_source"]
+                                else:
+                                    merged.pop("multiple_source", None)
+                        old["hkipox"] = merged
                     if it.get("published"):
                         old["published"] = it["published"].astimezone(timezone.utc).isoformat()
                     if it.get("category"):
