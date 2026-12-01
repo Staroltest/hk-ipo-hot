@@ -5,7 +5,7 @@
  "date": "December 2, 2026",
  "date_iso": "2026-12-02",
  "issue": 3,
- "generated_at": "2026-12-01T22:21:23.096856+00:00",
+ "generated_at": "2026-12-01T23:28:22.814132+00:00",
  "summary": "4 items collected in the past 7 days, 4 picks (Subscribing 3, Upcoming 1). Headline: SSI New Material (Zhenjiang) Co., Ltd. (03707).",
  "items": [
   {
@@ -28,9 +28,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 273.3,
+   "hot_score": 270.5,
    "prev_rank": 2,
-   "prev_hot_score": 275.8
+   "prev_hot_score": 270.8
   },
   {
    "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
@@ -52,9 +52,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 273.3,
+   "hot_score": 270.5,
    "prev_rank": 3,
-   "prev_hot_score": 275.8
+   "prev_hot_score": 270.8
   },
   {
    "id": "bad33a893b94c69f933fd089b7691cb1d0bb5947",
@@ -75,9 +75,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 132.6,
+   "hot_score": 131.2,
    "prev_rank": 4,
-   "prev_hot_score": 133.8
+   "prev_hot_score": 131.3
   },
   {
    "id": "7d61f420d29bd710ab39fa138a21288331e2d886",
@@ -87,7 +87,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-07T16:00:00+00:00",
    "en_title": "Artosyn Microelectronics (Hefei) Co., Ltd. (00977)",
-   "en_oneliner": "Visual AI chipmaker Artosyn opened subscriptions on 30 November at HK$125.00-131.20, with subscriptions running 30 November to 3 December and listing on 8 December; each board lot is 50 shares, about HK$6,626 to enter. Oversubscribed about 8.02 times.",
+   "en_oneliner": "Visual AI chipmaker Artosyn opened subscriptions on 30 November at HK$125.00-131.20, with subscriptions running 30 November to 3 December and listing on 8 December; each board lot is 50 shares, about HK$6,626 to enter. Oversubscribed about 49.95 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -98,9 +98,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 323.6,
+   "hot_score": 320.3,
    "prev_rank": 1,
-   "prev_hot_score": 326.6
+   "prev_hot_score": 320.6
   }
  ]
 }
