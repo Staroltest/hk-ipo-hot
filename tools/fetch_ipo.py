@@ -89,11 +89,12 @@ def _parse_offer_period(text, year_hint=None):
     """'Offer open 16-19 November 2026' / 'Offer open 30 October - 4 November 2026'
     / 'offer period 23 November-1 December 2026'
     / 'Offer open (27 November to 2 December)'（FinKit 2026-11-27 起的新写法：
-    括号 + to 连接 + 无年份）-> (start_date, end_date)，解析失败返回 (None, None)。
+    括号 + to 连接 + 无年份）/ 'Offer closed (27 November to 2 December 2026)'
+    （FinKit 认购截止后改写，2026-12-03 实测 03707/03364）-> (start_date, end_date)，解析失败返回 (None, None)。
     无年份时取当年（跨年如 12 月到 1 月则结束年 +1）；快照只保留近 30 天
     的条目，招股窗口总在今天附近，当年假设是安全的。"""
     m = re.search(
-        r"(?:Offer open|offer period)\s*\(?\s*(\d{1,2})\s+([A-Za-z]+)\s+"
+        r"(?:Offer open|Offer closed|offer period)\s*\(?\s*(\d{1,2})\s+([A-Za-z]+)\s+"
         r"(?:to|[-–])\s+(\d{1,2})\s+([A-Za-z]+)(?:\s+(\d{4}))?\s*\)?",
         text, re.I)
     if m:
@@ -108,7 +109,7 @@ def _parse_offer_period(text, year_hint=None):
             except ValueError:
                 return None, None
     m = re.search(
-        r"(?:Offer open|offer period)\s*\(?\s*(\d{1,2})\s+(?:to|[-–])\s*"
+        r"(?:Offer open|Offer closed|offer period)\s*\(?\s*(\d{1,2})\s+(?:to|[-–])\s*"
         r"(\d{1,2})\s+([A-Za-z]+)(?:\s+(\d{4}))?\s*\)?", text, re.I)
     if m:
         d1, d2, mon = int(m.group(1)), int(m.group(2)), m.group(3)
