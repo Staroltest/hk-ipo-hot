@@ -5,7 +5,7 @@
  "date": "December 4, 2026",
  "date_iso": "2026-12-04",
  "issue": 3,
- "generated_at": "2026-12-03T22:21:33.763901+00:00",
+ "generated_at": "2026-12-03T23:32:50.021045+00:00",
  "summary": "4 items collected in the past 7 days, 4 picks (Grey market 2, Upcoming 1, Listed today 1). Headline: SSI New Material (Zhenjiang) Co., Ltd. (03707).",
  "items": [
   {
@@ -28,9 +28,9 @@
    "reason": "Covers Grey market and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 174.9,
+   "hot_score": 173.0,
    "prev_rank": 2,
-   "prev_hot_score": 175.7
+   "prev_hot_score": 173.3
   },
   {
    "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
@@ -52,9 +52,9 @@
    "reason": "Covers Grey market and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 174.9,
+   "hot_score": 173.0,
    "prev_rank": 3,
-   "prev_hot_score": 175.7
+   "prev_hot_score": 173.3
   },
   {
    "id": "7d61f420d29bd710ab39fa138a21288331e2d886",
@@ -75,9 +75,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 218.6,
+   "hot_score": 216.2,
    "prev_rank": 1,
-   "prev_hot_score": 219.6
+   "prev_hot_score": 216.6
   },
   {
    "id": "bad33a893b94c69f933fd089b7691cb1d0bb5947",
@@ -87,7 +87,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-03T16:00:00+00:00",
    "en_title": "Changzhou Microintelligence Co., Ltd. (03275)",
-   "en_oneliner": "Robotics firm Microintelligence relaunched its offering on 23 November at HK$12.07-15.69, with subscriptions open 23 November to 1 December and listing on 4 December; it withdrew its October attempt and now seeks up to about HK$585 million. Grey-market trading runs 16:15-18:30 on 3 December. Oversubscribed about 2543.07 times.",
+   "en_oneliner": "Robotics firm Microintelligence relaunched its offering on 23 November at HK$12.07-15.69, with subscriptions open 23 November to 1 December and listing on 4 December; it withdrew its October attempt and now seeks up to about HK$585 million. Grey-market trading ran 16:15-18:30 on 3 December, closing up about 94.7% (HKIPOx). Oversubscribed about 2543.07 times.",
    "category": "listed-today",
    "category_label": "Listed today",
    "tier": "T2",
@@ -98,9 +98,9 @@
    "reason": "Covers Listing and Offer price · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 80.1,
+   "hot_score": 79.2,
    "prev_rank": 4,
-   "prev_hot_score": 85.2
+   "prev_hot_score": 79.4
   }
  ]
 }
