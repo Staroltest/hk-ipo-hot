@@ -4279,8 +4279,19 @@ def main():
                                 merged[_k] = fresh[_k]
                         if fresh.get("multiple") is not None:
                             _old_m = (old.get("hkipox") or {}).get("multiple")
+                            _old_src = (old.get("hkipox") or {}).get("multiple_source")
+                            # 已定案的配发倍数不被 vbkr 回退值覆盖：认购截止、
+                            # 进入暗盘/上市/首日后，倍数以配发公告（HKIPOx 口径）
+                            # 为准；vbkr 孖展口径与之差 0.01x 只是口径取整，
+                            # 不是真实上涨（2026-12-04 11:21 轮：03707 的
+                            # 1394.62x 被 1394.63x 打掉）。只有已存值本身也
+                            # 是 vbkr 回退值时，才允许同口径刷新。
+                            _final_cat = it.get("category") in (
+                                "grey-market", "listed-today", "debut")
+                            _frozen = (_final_cat and _old_m
+                                       and _old_src != "vbkr")
                             if (fresh.get("multiple_source") == "vbkr"
-                                    and _old_m):
+                                    and _old_m and not _frozen):
                                 try:
                                     _f = float(str(fresh["multiple"]).rstrip("x"))
                                     _o = float(str(_old_m).rstrip("x"))
@@ -4289,6 +4300,8 @@ def main():
                                 if _f > _o:
                                     merged["multiple"] = fresh["multiple"]
                                     merged["multiple_source"] = "vbkr"
+                            elif _frozen:
+                                pass
                             else:
                                 merged["multiple"] = fresh["multiple"]
                                 if fresh.get("multiple_source"):
