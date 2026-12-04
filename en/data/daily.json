@@ -5,7 +5,7 @@
  "date": "December 5, 2026",
  "date_iso": "2026-12-05",
  "issue": 19,
- "generated_at": "2026-12-04T22:21:23.759059+00:00",
+ "generated_at": "2026-12-04T23:33:45.945843+00:00",
  "summary": "3 items collected in the past 24 hours, 3 picks (Grey market 2, Upcoming 1). Headline: SSI New Material (Zhenjiang) Co., Ltd. (03707).",
  "items": [
   {
@@ -28,9 +28,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 139.9,
+   "hot_score": 138.4,
    "prev_rank": 2,
-   "prev_hot_score": 140.6
+   "prev_hot_score": 138.6
   },
   {
    "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
@@ -52,9 +52,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 139.9,
+   "hot_score": 138.4,
    "prev_rank": 3,
-   "prev_hot_score": 140.6
+   "prev_hot_score": 138.6
   },
   {
    "id": "7d61f420d29bd710ab39fa138a21288331e2d886",
@@ -75,9 +75,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 174.9,
+   "hot_score": 172.9,
    "prev_rank": 1,
-   "prev_hot_score": 175.7
+   "prev_hot_score": 173.3
   }
  ]
 }
