@@ -1,12 +1,12 @@
 {
  "kind": "daily",
- "key": "2026-12-04",
- "label": "Dec 4",
- "date": "December 4, 2026",
- "date_iso": "2026-12-04",
- "issue": 18,
- "generated_at": "2026-12-03T23:32:50.021045+00:00",
- "summary": "4 items collected in the past 24 hours, 4 picks (Grey market 2, Upcoming 1, Listed today 1). Headline: SSI New Material (Zhenjiang) Co., Ltd. (03707).",
+ "key": "2026-12-05",
+ "label": "Dec 5",
+ "date": "December 5, 2026",
+ "date_iso": "2026-12-05",
+ "issue": 19,
+ "generated_at": "2026-12-04T22:21:23.759059+00:00",
+ "summary": "3 items collected in the past 24 hours, 3 picks (Grey market 2, Upcoming 1). Headline: SSI New Material (Zhenjiang) Co., Ltd. (03707).",
  "items": [
   {
    "id": "ef666146dabcc186892ac0c420e67eb47f6488dd",
@@ -25,12 +25,12 @@
     "Offer price"
    ],
    "score": 95,
-   "reason": "Covers Grey market and Listing · Published within 6 hours",
+   "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 173.0,
+   "hot_score": 139.9,
    "prev_rank": 2,
-   "prev_hot_score": 173.3
+   "prev_hot_score": 140.6
   },
   {
    "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
@@ -49,12 +49,12 @@
     "Offer price"
    ],
    "score": 95,
-   "reason": "Covers Grey market and Listing · Published within 6 hours",
+   "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 173.0,
+   "hot_score": 139.9,
    "prev_rank": 3,
-   "prev_hot_score": 173.3
+   "prev_hot_score": 140.6
   },
   {
    "id": "7d61f420d29bd710ab39fa138a21288331e2d886",
@@ -75,32 +75,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 216.2,
+   "hot_score": 174.9,
    "prev_rank": 1,
-   "prev_hot_score": 216.6
-  },
-  {
-   "id": "bad33a893b94c69f933fd089b7691cb1d0bb5947",
-   "title": "Changzhou Microintelligence Co., Ltd. (03275)",
-   "link": "https://finkit.hk/en/ipo/03275",
-   "source": "FinKit IPO Snapshot",
-   "source_id": "finkit-ipo",
-   "published": "2026-12-03T16:00:00+00:00",
-   "en_title": "Changzhou Microintelligence Co., Ltd. (03275)",
-   "en_oneliner": "Robotics firm Microintelligence relaunched its offering on 23 November at HK$12.07-15.69, with subscriptions open 23 November to 1 December and listing on 4 December; it withdrew its October attempt and now seeks up to about HK$585 million. Grey-market trading ran 16:15-18:30 on 3 December, closing up about 94.7% (HKIPOx). Oversubscribed about 2543.07 times.",
-   "category": "listed-today",
-   "category_label": "Listed today",
-   "tier": "T2",
-   "tags": [
-    "Offer price"
-   ],
-   "score": 85,
-   "reason": "Covers Listing and Offer price · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 79.2,
-   "prev_rank": 4,
-   "prev_hot_score": 79.4
+   "prev_hot_score": 175.7
   }
  ]
 }
