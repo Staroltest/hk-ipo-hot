@@ -4286,8 +4286,13 @@ def main():
                             # 不是真实上涨（2026-12-04 11:21 轮：03707 的
                             # 1394.62x 被 1394.63x 打掉）。只有已存值本身也
                             # 是 vbkr 回退值时，才允许同口径刷新。
-                            _final_cat = it.get("category") in (
+                            # 已存分类也算：HKIPOx 403 时新抓分类会掉回
+                            # upcoming（2026-12-05 00:25 轮 03707/03364），
+                            # 只看新抓分类会让冻结失效。
+                            _final_cat = (it.get("category") in (
                                 "grey-market", "listed-today", "debut")
+                                or old.get("category") in (
+                                "grey-market", "listed-today", "debut"))
                             _frozen = (_final_cat and _old_m
                                        and _old_src != "vbkr")
                             if (fresh.get("multiple_source") == "vbkr"
@@ -4312,8 +4317,17 @@ def main():
                     if it.get("published"):
                         old["published"] = it["published"].astimezone(timezone.utc).isoformat()
                     if it.get("category"):
-                        old["category"] = it["category"]
-                        old["category_label"] = cat_label.get(it["category"], it["category"])
+                        # 生命周期只向前：已进暗盘/上市/首日的条目不许
+                        # 掉回招股中/即将上市——HKIPOx 403 时新抓分类缺
+                        # 暗盘信息会误判为 upcoming（2026-12-05 00:25
+                        # 轮 03707/03364 即如此）；向前推进不受影响。
+                        _adv = ("grey-market", "listed-today", "debut")
+                        _early = ("subscribing", "upcoming")
+                        if not (old.get("category") in _adv
+                                and it["category"] in _early):
+                            old["category"] = it["category"]
+                            old["category_label"] = cat_label.get(
+                                it["category"], it["category"])
                     # 手动分类覆盖：FinKit 快照滞后时（如 03275 重新招股后
                     # 仍显示 10 月旧卡片），store.json 里 category_override
                     # 锁定的分类不被每轮刷新覆盖；FinKit 跟上后删掉该字段
