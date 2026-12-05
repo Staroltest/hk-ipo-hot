@@ -2,10 +2,10 @@
  "kind": "weekly",
  "key": "2026-W49",
  "label": "Week 49, 2026",
- "date": "December 5, 2026",
- "date_iso": "2026-12-05",
+ "date": "December 6, 2026",
+ "date_iso": "2026-12-06",
  "issue": 3,
- "generated_at": "2026-12-04T23:33:45.945843+00:00",
+ "generated_at": "2026-12-05T22:21:59.263340+00:00",
  "summary": "4 items collected in the past 7 days, 4 picks (Grey market 2, Upcoming 1, Debut 1). Headline: SSI New Material (Zhenjiang) Co., Ltd. (03707).",
  "items": [
   {
@@ -16,7 +16,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-06T16:00:00+00:00",
    "en_title": "SSI New Material (Zhenjiang) Co., Ltd. (03707)",
-   "en_oneliner": "New materials company SSI New Material took subscriptions from 27 November to 2 December, with an offer price of HK$6.00 to HK$7.00, and lists on 7 December. Oversubscribed about 1394.62 times.",
+   "en_oneliner": "New materials company SSI New Material took subscriptions from 27 November to 2 December, with an offer price of HK$6.00 to HK$7.00, and lists on 7 December. Grey-market trading ran 16:15–18:30 on 4 December, closing down about 5.6% (Zhitong Finance). Oversubscribed about 1394.62 times.",
    "category": "grey-market",
    "category_label": "Grey market",
    "tier": "T2",
@@ -28,9 +28,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 138.4,
+   "hot_score": 111.9,
    "prev_rank": 2,
-   "prev_hot_score": 138.6
+   "prev_hot_score": 112.5
   },
   {
    "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
@@ -40,7 +40,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-06T16:00:00+00:00",
    "en_title": "Yuen Kee Food Group Co., Ltd. (03364)",
-   "en_oneliner": "Food company Yuen Kee Food Group took subscriptions from 27 November to 2 December, with an offer price of HK$23.00 to HK$28.00, and lists on 7 December. Oversubscribed about 15.96 times.",
+   "en_oneliner": "Food company Yuen Kee Food Group took subscriptions from 27 November to 2 December, with an offer price of HK$23.00 to HK$28.00, and lists on 7 December. Grey-market trading ran 16:15–18:30 on 4 December, closing up about 0.5% (Phillip Securities, via Guandian). Oversubscribed about 15.96 times.",
    "category": "grey-market",
    "category_label": "Grey market",
    "tier": "T2",
@@ -52,9 +52,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 138.4,
+   "hot_score": 111.9,
    "prev_rank": 3,
-   "prev_hot_score": 138.6
+   "prev_hot_score": 112.5
   },
   {
    "id": "7d61f420d29bd710ab39fa138a21288331e2d886",
@@ -75,9 +75,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 172.9,
+   "hot_score": 139.9,
    "prev_rank": 1,
-   "prev_hot_score": 173.3
+   "prev_hot_score": 140.6
   },
   {
    "id": "bad33a893b94c69f933fd089b7691cb1d0bb5947",
@@ -98,9 +98,9 @@
    "reason": "Covers Listing and Offer price · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 55.9,
+   "hot_score": 45.2,
    "prev_rank": 4,
-   "prev_hot_score": 56.0
+   "prev_hot_score": 45.5
   }
  ]
 }
