@@ -5,7 +5,7 @@
  "date": "2026年12月07日",
  "date_iso": "2026-12-07",
  "issue": 2,
- "generated_at": "2026-12-06T22:21:17.465519+00:00",
+ "generated_at": "2026-12-06T23:30:43.874372+00:00",
  "summary": "过去 30 天共收录 15 条动态，精选 10 条（暗盘 1 条、今日上市 2 条、首日表现 7 条）。头条：酷芯微電子 (00977)。",
  "items": [
   {
@@ -27,9 +27,9 @@
    "reason": "涉及暗盘与上市 · 6 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 111.9,
+   "hot_score": 110.7,
    "prev_rank": 1,
-   "prev_hot_score": 113.0
+   "prev_hot_score": 110.9
   },
   {
    "id": "ef666146dabcc186892ac0c420e67eb47f6488dd",
@@ -51,9 +51,9 @@
    "reason": "涉及上市与招股价 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 84.8,
+   "hot_score": 83.9,
    "prev_rank": 2,
-   "prev_hot_score": 90.4
+   "prev_hot_score": 84.0
   },
   {
    "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
@@ -75,9 +75,9 @@
    "reason": "涉及上市与招股价 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 84.8,
+   "hot_score": 83.9,
    "prev_rank": 3,
-   "prev_hot_score": 90.4
+   "prev_hot_score": 84.0
   },
   {
    "id": "876e3441adc79ae23f60d8cce20951343453dd4c",
