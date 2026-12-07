@@ -5,7 +5,7 @@
  "date": "December 8, 2026",
  "date_iso": "2026-12-08",
  "issue": 22,
- "generated_at": "2026-12-07T22:21:28.597743+00:00",
+ "generated_at": "2026-12-07T23:31:48.819833+00:00",
  "summary": "2 items collected in the past 24 hours, 2 picks (Subscribing 1, Listed today 1). Headline: Tanboer Group Co., Ltd. (02437).",
  "items": [
   {
@@ -28,9 +28,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 427.0,
+   "hot_score": 422.4,
    "prev_rank": 1,
-   "prev_hot_score": 431.0
+   "prev_hot_score": 423.0
   },
   {
    "id": "7d61f420d29bd710ab39fa138a21288331e2d886",
@@ -51,9 +51,9 @@
    "reason": "Covers Listing and Offer price · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 84.8,
+   "hot_score": 83.9,
    "prev_rank": 2,
-   "prev_hot_score": 90.4
+   "prev_hot_score": 84.0
   }
  ]
 }
