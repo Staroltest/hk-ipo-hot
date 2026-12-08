@@ -5,8 +5,8 @@
  "date": "December 9, 2026",
  "date_iso": "2026-12-09",
  "issue": 23,
- "generated_at": "2026-12-08T22:21:17.227372+00:00",
- "summary": "2 items collected in the past 24 hours, 2 picks (Subscribing 1, Upcoming 1). Headline: Tanboer Group Co., Ltd. (02437).",
+ "generated_at": "2026-12-08T23:31:12.808771+00:00",
+ "summary": "2 items collected in the past 24 hours, 2 picks (Subscribing 2). Headline: Tanboer Group Co., Ltd. (02437).",
  "items": [
   {
    "id": "b55c6f7065562d40703ddcfa3cd0682fe51e3173",
@@ -28,9 +28,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 341.6,
+   "hot_score": 337.9,
    "prev_rank": 2,
-   "prev_hot_score": 343.2
+   "prev_hot_score": 338.4
   },
   {
    "id": "0aa2f116a9aba56d040085932fd58309d20d2ff8",
@@ -40,20 +40,20 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-15T16:00:00+00:00",
    "en_title": "Baojiyuan TCM (07682)",
-   "en_oneliner": "Hong Kong's largest traditional Chinese medicine group, Baojiyuan TCM, opened subscriptions on 8 December at HK$1.29-1.55, with subscriptions running 8 to 11 December and listing on 16 December; each board lot is 1,000 shares, about HK$1,566 to enter, with 145 million shares on offer globally. Oversubscribed about 3.45 times.",
-   "category": "upcoming",
-   "category_label": "Upcoming",
+   "en_oneliner": "Hong Kong's largest traditional Chinese medicine group, Baojiyuan TCM, opened subscriptions on 8 December at HK$1.29-1.55, with subscriptions running 8 to 11 December and listing on 16 December; each board lot is 1,000 shares, about HK$1,566 to enter, with 145 million shares on offer globally. Oversubscribed about 3.65 times.",
+   "category": "subscribing",
+   "category_label": "Subscribing",
    "tier": "T2",
    "tags": [
     "Offer price"
    ],
    "score": 95,
-   "reason": "Covers Listing and Offer price · Published within 6 hours",
+   "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 427.0,
+   "hot_score": 422.4,
    "prev_rank": 1,
-   "prev_hot_score": 429.0
+   "prev_hot_score": 423.0
   }
  ]
 }

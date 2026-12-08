@@ -5,8 +5,8 @@
  "date": "2026年12月09日",
  "date_iso": "2026-12-09",
  "issue": 23,
- "generated_at": "2026-12-08T22:21:17.227372+00:00",
- "summary": "过去 24 小时共收录 2 条动态，精选 2 条（招股中 1 条、即将上市 1 条）。头条：坦博爾 (02437)。",
+ "generated_at": "2026-12-08T23:31:12.808771+00:00",
+ "summary": "过去 24 小时共收录 2 条动态，精选 2 条（招股中 2 条）。头条：坦博爾 (02437)。",
  "items": [
   {
    "id": "b55c6f7065562d40703ddcfa3cd0682fe51e3173",
@@ -28,9 +28,9 @@
    "reason": "涉及认购与上市 · 6 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 341.6,
+   "hot_score": 337.9,
    "prev_rank": 2,
-   "prev_hot_score": 343.2
+   "prev_hot_score": 338.4
   },
   {
    "id": "0aa2f116a9aba56d040085932fd58309d20d2ff8",
@@ -40,20 +40,20 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-15T16:00:00+00:00",
    "zh_title": "保濟元和 (07682)",
-   "zh_oneliner": "香港最大中医药集团保濟元和 12 月 8 日起招股，招股价 1.29 至 1.55 港元，12 月 8 日至 12 月 11 日认购，12 月 16 日上市；每手 1,000 股，入场费约 1,566 港元，全球发售 1.45 亿股。认购约 3.45 倍。",
-   "category": "upcoming",
-   "category_label": "即将上市",
+   "zh_oneliner": "香港最大中医药集团保濟元和 12 月 8 日起招股，招股价 1.29 至 1.55 港元，12 月 8 日至 12 月 11 日认购，12 月 16 日上市；每手 1,000 股，入场费约 1,566 港元，全球发售 1.45 亿股。认购约 3.65 倍。",
+   "category": "subscribing",
+   "category_label": "招股中",
    "tier": "T2",
    "tags": [
     "招股价"
    ],
    "score": 95,
-   "reason": "涉及上市与招股价 · 6 小时内发布",
+   "reason": "涉及认购与上市 · 6 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 427.0,
+   "hot_score": 422.4,
    "prev_rank": 1,
-   "prev_hot_score": 429.0
+   "prev_hot_score": 423.0
   }
  ]
 }
