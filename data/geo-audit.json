@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08",
+ "generated_at": "2026-12-09",
  "site": "https://hk-ipo-hot.pages.dev",
  "summary": {
   "total": 11,
@@ -72,7 +72,7 @@
    "key": "feed",
    "label": "feed.xml 正常",
    "status": "pass",
-   "detail": "RSS 2.0 正常，中英各含 5 / 5 条"
+   "detail": "RSS 2.0 正常，中英各含 3 / 3 条"
   }
  ]
 }
