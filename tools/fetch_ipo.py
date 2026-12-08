@@ -215,6 +215,15 @@ def fetch_grey_dates(items, today):
         try:
             page = _http_get(FINKIT_DETAIL.format(it["code"]), timeout=20).decode("utf-8", "ignore")
             text = _clean(page)
+            # 详情页还写招股期（如 07682 的 "Offer period 8 to 11 December
+            # 2026"），列表卡片里没有这句时靠它补：2026-12-09 实测 07682
+            # 列表卡无招股期、详情页有，缺了它分类会误判为 upcoming。
+            # 只补列表解析没给出的那只，列表已有的不动；招股期过了后
+            # categorize 会自动回到 upcoming，不用手工删字段。
+            if not it.get("offer_start") or not it.get("offer_end"):
+                _s, _e = _parse_offer_period(text)
+                if _s and _e:
+                    it["offer_start"], it["offer_end"] = _s, _e
             m = re.search(r"Grey market:\s*(\d{4}-\d{2}-\d{2})", text)
             if not m:
                 m2 = re.search(r"Grey market trading:\s*(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", text)
