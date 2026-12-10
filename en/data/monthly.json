@@ -2,11 +2,11 @@
  "kind": "monthly",
  "key": "2026-12",
  "label": "December 2026",
- "date": "December 10, 2026",
- "date_iso": "2026-12-10",
+ "date": "December 11, 2026",
+ "date_iso": "2026-12-11",
  "issue": 2,
- "generated_at": "2026-12-09T22:24:52.516057+00:00",
- "summary": "14 items collected in the past 30 days, 10 picks (Subscribing 2, Debut 8). Headline: Tanboer Group Co., Ltd. (02437).",
+ "generated_at": "2026-12-10T22:21:32.850927+00:00",
+ "summary": "14 items collected in the past 30 days, 10 picks (Upcoming 1, Subscribing 2, Debut 7). Headline: Tanboer Group Co., Ltd. (02437).",
  "items": [
   {
    "id": "b55c6f7065562d40703ddcfa3cd0682fe51e3173",
@@ -16,21 +16,21 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-14T16:00:00+00:00",
    "en_title": "Tanboer Group Co., Ltd. (02437)",
-   "en_oneliner": "Outdoor apparel brand Tanboer, known for its down jackets, opened subscriptions on 7 December at HK$9.00-11.00, with subscriptions running 7 December to noon on 10 December and listing on 15 December; each board lot is 500 shares, about HK$5,555 to enter, raising up to about HK$613 million. Oversubscribed about 83.08 times.",
-   "category": "subscribing",
-   "category_label": "Subscribing",
+   "en_oneliner": "Outdoor apparel brand Tanboer, known for its down jackets, opened subscriptions on 7 December at HK$9.00-11.00, with subscriptions running 7 December to noon on 10 December and listing on 15 December; each board lot is 500 shares, about HK$5,555 to enter, raising up to about HK$613 million. Oversubscribed about 218.54 times.",
+   "category": "upcoming",
+   "category_label": "Upcoming",
    "tier": "T2",
    "tags": [
     "Listing",
     "Offer price"
    ],
    "score": 95,
-   "reason": "Covers Subscription and Listing · Published within 6 hours",
+   "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 273.1,
-   "prev_rank": 2,
-   "prev_hot_score": 275.8
+   "hot_score": 218.6,
+   "prev_rank": 3,
+   "prev_hot_score": 220.7
   },
   {
    "id": "0aa2f116a9aba56d040085932fd58309d20d2ff8",
@@ -40,7 +40,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-15T16:00:00+00:00",
    "en_title": "Baojiyuan TCM (07682)",
-   "en_oneliner": "Hong Kong's largest traditional Chinese medicine group, Baojiyuan TCM, opened subscriptions on 8 December at HK$1.29-1.55, with subscriptions running 8 to 11 December and listing on 16 December; each board lot is 1,000 shares, about HK$1,566 to enter, with 145 million shares on offer globally. Oversubscribed about 52.34 times.",
+   "en_oneliner": "Hong Kong's largest traditional Chinese medicine group, Baojiyuan TCM, opened subscriptions on 8 December at HK$1.29-1.55, with subscriptions running 8 to 11 December and listing on 16 December; each board lot is 1,000 shares, about HK$1,566 to enter, with 145 million shares on offer globally. Oversubscribed about 536.56 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -51,32 +51,34 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 341.4,
-   "prev_rank": 1,
-   "prev_hot_score": 344.8
+   "hot_score": 273.3,
+   "prev_rank": 2,
+   "prev_hot_score": 275.8
   },
   {
-   "id": "7d61f420d29bd710ab39fa138a21288331e2d886",
-   "title": "Hefei Kuxin Microelectronics Co., Ltd. (00977)",
-   "link": "https://finkit.hk/en/ipo/00977",
+   "id": "a4e811059e27a4d2449314c0c66a5c3d72550519",
+   "title": "Rayson HI-TECH(SZ) Co., Ltd. (06800)",
+   "link": "https://finkit.hk/en/ipo/06800",
    "source": "FinKit IPO Snapshot",
    "source_id": "finkit-ipo",
-   "published": "2026-12-07T16:00:00+00:00",
-   "en_title": "Hefei Kuxin Microelectronics Co., Ltd. (00977)",
-   "en_oneliner": "Visual AI chipmaker Kuxin Microelectronics opened subscriptions on 30 November at HK$125.00-131.20, with subscriptions running 30 November to 3 December and listing on 8 December; each board lot is 50 shares, about HK$6,626 to enter. Priced at HK$131.20 (the top of the range). Grey-market trading ran 16:15-18:30 on 7 December, closing at HK$264.40 on Futu, up about 101.52% (AAStocks). It opened its first day at HK$261.60 (+99.39%) and closed at HK$283.00 (+115.70%), a paper gain of about HK$7,590 per board lot.",
-   "category": "debut",
-   "category_label": "Debut",
+   "published": "2026-12-17T16:00:00+00:00",
+   "en_title": "Rayson HI-TECH(SZ) Co., Ltd. (06800)",
+   "en_oneliner": "Shenzhen-based embedded-memory maker Rayson HI-TECH opens its offer from 10 to 15 December at HK$216.00–230.00, with a board lot of 50 shares costing about HK$11,616 at the top of the range, and lists on 18 December. Oversubscribed about 4.33 times.",
+   "category": "subscribing",
+   "category_label": "Subscribing",
    "tier": "T2",
    "tags": [
+    "Subscription",
+    "Listing",
     "Offer price"
    ],
-   "score": 75,
-   "reason": "Covers Listing and Offer price · Relevant to this topic",
+   "score": 95,
+   "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 45.2,
-   "prev_rank": 3,
-   "prev_hot_score": 45.7
+   "hot_score": 427.0,
+   "prev_rank": 1,
+   "prev_hot_score": 431.0
   },
   {
    "id": "876e3441adc79ae23f60d8cce20951343453dd4c",
@@ -179,31 +181,6 @@
    "prev_hot_score": null
   },
   {
-   "id": "aad5341f6883e4caa8b86339e5a6e2c05d09f68b",
-   "title": "Sichuan Neautus Traditional Chinese Medicine Co., Ltd. (02206)",
-   "link": "https://finkit.hk/en/ipo/02206",
-   "source": "FinKit IPO Snapshot",
-   "source_id": "finkit-ipo",
-   "published": "2026-11-10T16:00:00+00:00",
-   "en_title": "Sichuan Neautus Traditional Chinese Medicine Co., Ltd. (02206)",
-   "en_oneliner": "Traditional Chinese medicine company Neautus listed on 11 November at an offer range of HK$40.20-50.55. It closed its first day up 71.64%, after rising 23.23% in the grey market.",
-   "category": "debut",
-   "category_label": "Debut",
-   "tier": "T2",
-   "tags": [
-    "Listing",
-    "Offer price",
-    "Debut"
-   ],
-   "score": 65,
-   "reason": "Covers Listing and Offer price · Relevant to this topic",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 65,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
    "id": "bad33a893b94c69f933fd089b7691cb1d0bb5947",
    "title": "Changzhou Microintelligence Co., Ltd. (03275)",
    "link": "https://finkit.hk/en/ipo/03275",
@@ -222,9 +199,9 @@
    "reason": "Covers Listing and Offer price · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 16.1,
-   "prev_rank": 6,
-   "prev_hot_score": 16.2
+   "hot_score": 65,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "ef666146dabcc186892ac0c420e67eb47f6488dd",
@@ -246,9 +223,33 @@
    "reason": "Covers Listing and Offer price · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 31.4,
-   "prev_rank": 4,
-   "prev_hot_score": 31.7
+   "hot_score": 25.1,
+   "prev_rank": 5,
+   "prev_hot_score": 25.3
+  },
+  {
+   "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
+   "title": "Yuen Kee Food Group Co., Ltd. (03364)",
+   "link": "https://finkit.hk/en/ipo/03364",
+   "source": "FinKit IPO Snapshot",
+   "source_id": "finkit-ipo",
+   "published": "2026-12-06T16:00:00+00:00",
+   "en_title": "Yuen Kee Food Group Co., Ltd. (03364)",
+   "en_oneliner": "Food company Yuen Kee Food Group took subscriptions from 27 November to 2 December, with an offer price of HK$23.00 to HK$28.00, priced at HK$24.48, and lists on 7 December. Grey-market trading ran 16:15–18:30 on 4 December, closing up about 0.5% (Phillip Securities, via Guandian). It opened its first day at HK$25.26 (+3.19%) and closed flat at HK$24.48.",
+   "category": "debut",
+   "category_label": "Debut",
+   "tier": "T2",
+   "tags": [
+    "Listing",
+    "Offer price"
+   ],
+   "score": 65,
+   "reason": "Covers Listing and Offer price · Relevant to this topic",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 25.1,
+   "prev_rank": 6,
+   "prev_hot_score": 25.3
   }
  ]
 }
