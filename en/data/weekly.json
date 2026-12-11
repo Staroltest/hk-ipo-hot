@@ -2,11 +2,11 @@
  "kind": "weekly",
  "key": "2026-W50",
  "label": "Week 50, 2026",
- "date": "December 11, 2026",
- "date_iso": "2026-12-11",
+ "date": "December 12, 2026",
+ "date_iso": "2026-12-12",
  "issue": 4,
- "generated_at": "2026-12-10T23:35:16.411135+00:00",
- "summary": "6 items collected in the past 7 days, 6 picks (Upcoming 1, Subscribing 2, Debut 3). Headline: Tanboer Group Co., Ltd. (02437).",
+ "generated_at": "2026-12-11T22:21:23.007802+00:00",
+ "summary": "6 items collected in the past 7 days, 6 picks (Upcoming 2, Subscribing 1, Debut 3). Headline: Tanboer Group Co., Ltd. (02437).",
  "items": [
   {
    "id": "b55c6f7065562d40703ddcfa3cd0682fe51e3173",
@@ -28,9 +28,9 @@
    "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 216.1,
+   "hot_score": 174.9,
    "prev_rank": 3,
-   "prev_hot_score": 216.6
+   "prev_hot_score": 176.5
   },
   {
    "id": "0aa2f116a9aba56d040085932fd58309d20d2ff8",
@@ -40,20 +40,20 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-15T16:00:00+00:00",
    "en_title": "Baojiyuan TCM (07682)",
-   "en_oneliner": "Hong Kong's largest traditional Chinese medicine group, Baojiyuan TCM, opened subscriptions on 8 December at HK$1.29-1.55, with subscriptions running 8 to 11 December and listing on 16 December; each board lot is 1,000 shares, about HK$1,566 to enter, with 145 million shares on offer globally. Oversubscribed about 536.56 times.",
-   "category": "subscribing",
-   "category_label": "Subscribing",
+   "en_oneliner": "Hong Kong's largest traditional Chinese medicine group, Baojiyuan TCM, opened subscriptions on 8 December at HK$1.29-1.55, with subscriptions running 8 to 11 December and listing on 16 December; each board lot is 1,000 shares, about HK$1,566 to enter, with 145 million shares on offer globally. Oversubscribed about 2274.13 times.",
+   "category": "upcoming",
+   "category_label": "Upcoming",
    "tier": "T2",
    "tags": [
     "Offer price"
    ],
    "score": 95,
-   "reason": "Covers Subscription and Listing · Published within 6 hours",
+   "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 270.2,
+   "hot_score": 218.6,
    "prev_rank": 2,
-   "prev_hot_score": 270.7
+   "prev_hot_score": 220.7
   },
   {
    "id": "a4e811059e27a4d2449314c0c66a5c3d72550519",
@@ -63,7 +63,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-17T16:00:00+00:00",
    "en_title": "Rayson HI-TECH(SZ) Co., Ltd. (06800)",
-   "en_oneliner": "Shenzhen-based embedded-memory maker Rayson HI-TECH opens its offer from 10 to 15 December at HK$216.00–230.00, with a board lot of 50 shares costing about HK$11,616 at the top of the range, and lists on 18 December. Oversubscribed about 4.33 times.",
+   "en_oneliner": "Shenzhen-based embedded-memory maker Rayson HI-TECH opens its offer from 10 to 15 December at HK$216.00–230.00, with a board lot of 50 shares costing about HK$11,616 at the top of the range, and lists on 18 December. Oversubscribed about 10.84 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -76,9 +76,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 422.1,
+   "hot_score": 341.6,
    "prev_rank": 1,
-   "prev_hot_score": 423.0
+   "prev_hot_score": 344.8
   },
   {
    "id": "ef666146dabcc186892ac0c420e67eb47f6488dd",
@@ -100,9 +100,9 @@
    "reason": "Covers Listing and Offer price · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 24.8,
+   "hot_score": 20.1,
    "prev_rank": 5,
-   "prev_hot_score": 24.9
+   "prev_hot_score": 20.3
   },
   {
    "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
@@ -124,9 +124,9 @@
    "reason": "Covers Listing and Offer price · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 24.8,
+   "hot_score": 20.1,
    "prev_rank": 6,
-   "prev_hot_score": 24.9
+   "prev_hot_score": 20.3
   },
   {
    "id": "7d61f420d29bd710ab39fa138a21288331e2d886",
@@ -147,9 +147,9 @@
    "reason": "Covers Listing and Offer price · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 31.0,
+   "hot_score": 25.1,
    "prev_rank": 4,
-   "prev_hot_score": 31.1
+   "prev_hot_score": 25.3
   }
  ]
 }
