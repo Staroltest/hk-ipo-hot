@@ -5,7 +5,7 @@
  "date": "2026年12月12日",
  "date_iso": "2026-12-12",
  "issue": 2,
- "generated_at": "2026-12-11T22:21:23.007802+00:00",
+ "generated_at": "2026-12-11T23:27:28.125251+00:00",
  "summary": "过去 30 天共收录 12 条动态，精选 10 条（即将上市 2 条、招股中 1 条、首日表现 6 条、递表聆讯 1 条）。头条：坦博爾 (02437)。",
  "items": [
   {
@@ -28,9 +28,9 @@
    "reason": "涉及上市与招股价 · 6 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 174.9,
+   "hot_score": 173.1,
    "prev_rank": 3,
-   "prev_hot_score": 176.5
+   "prev_hot_score": 173.3
   },
   {
    "id": "0aa2f116a9aba56d040085932fd58309d20d2ff8",
@@ -40,7 +40,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-15T16:00:00+00:00",
    "zh_title": "保濟元和 (07682)",
-   "zh_oneliner": "香港最大中医药集团保濟元和 12 月 8 日起招股，招股价 1.29 至 1.55 港元，12 月 8 日至 12 月 11 日认购，12 月 16 日上市；每手 1,000 股，入场费约 1,566 港元，全球发售 1.45 亿股。认购约 2274.13 倍。",
+   "zh_oneliner": "香港最大中医药集团保濟元和 12 月 8 日起招股，招股价 1.29 至 1.55 港元，12 月 8 日至 12 月 11 日认购，12 月 16 日上市；每手 1,000 股，入场费约 1,566 港元，全球发售 1.45 亿股。认购约 2274.14 倍。",
    "category": "upcoming",
    "category_label": "即将上市",
    "tier": "T2",
@@ -51,9 +51,9 @@
    "reason": "涉及上市与招股价 · 6 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 218.6,
+   "hot_score": 216.4,
    "prev_rank": 2,
-   "prev_hot_score": 220.7
+   "prev_hot_score": 216.6
   },
   {
    "id": "a4e811059e27a4d2449314c0c66a5c3d72550519",
@@ -76,9 +76,9 @@
    "reason": "涉及认购与上市 · 6 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 341.6,
+   "hot_score": 338.1,
    "prev_rank": 1,
-   "prev_hot_score": 344.8
+   "prev_hot_score": 338.4
   },
   {
    "id": "876e3441adc79ae23f60d8cce20951343453dd4c",
@@ -173,9 +173,9 @@
    "reason": "涉及上市与招股价 · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 20.1,
+   "hot_score": 19.9,
    "prev_rank": 5,
-   "prev_hot_score": 20.3
+   "prev_hot_score": 19.9
   },
   {
    "id": "f106e8bca277a369f8d2ad6b63b28e42b228f12b",
@@ -197,9 +197,9 @@
    "reason": "涉及上市与招股价 · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 20.1,
+   "hot_score": 19.9,
    "prev_rank": 6,
-   "prev_hot_score": 20.3
+   "prev_hot_score": 19.9
   },
   {
    "id": "7d61f420d29bd710ab39fa138a21288331e2d886",
@@ -220,9 +220,9 @@
    "reason": "涉及上市与招股价 · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 25.1,
+   "hot_score": 24.8,
    "prev_rank": 4,
-   "prev_hot_score": 25.3
+   "prev_hot_score": 24.9
   },
   {
    "id": "36bc7ed1d24696bd219081ae07c463ecc28240e4",
