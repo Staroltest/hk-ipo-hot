@@ -1,9 +1,27 @@
 {
- "https://finkit.hk/en/ipo/09621": {
-  "zh_title": "遠信儲能 (09621)",
-  "en_oneliner": "Energy storage company RelyEZ listed on 9 November at an offer range of HK$8.54-11.10. It closed its first day up 59%, after rising 121.47% in the grey market.",
-  "zh_oneliner": "储能企业远信储能 11 月 9 日上市，招股价 8.54 至 11.10 港元。首日收涨 59%，暗盘涨 121.47%。",
-  "en_title": "RelyEZ Energy Storage Technology Co., Ltd. (09621)"
+ "https://finkit.hk/en/ipo/09917": {
+  "zh_title": "登臨科技－Ｐ (09917)",
+  "en_oneliner": "Semiconductor firm Denglin listed on 10 November at an offer range of HK$231.00-288.00, the highest pricing among this batch of listings. It closed its first day down 7.79%, after falling 4.24% in the grey market.",
+  "zh_oneliner": "半导体企业登临科技 11 月 10 日上市，招股价 231 至 288 港元，定价是这批新股里最高的。首日收跌 7.79%，暗盘跌 4.24%。",
+  "en_title": "Suzhou Denglin Technology Co., Ltd. (09917)"
+ },
+ "https://finkit.hk/en/ipo/06800": {
+  "zh_title": "晶存科技（06800）",
+  "zh_oneliner": "深圳嵌入式存储企业晶存科技 12 月 10 日至 15 日招股，发售价 216 至 230 港元，每手 50 股、入场费约 1.16 万港元，12 月 18 日上市。",
+  "en_title": "Rayson HI-TECH(SZ) Co., Ltd. (06800)",
+  "en_oneliner": "Shenzhen-based embedded-memory maker Rayson HI-TECH opens its offer from 10 to 15 December at HK$216.00–230.00, with a board lot of 50 shares costing about HK$11,616 at the top of the range, and lists on 18 December."
+ },
+ "https://finkit.hk/en/ipo/03275": {
+  "zh_title": "微億智造 (03275)",
+  "en_oneliner": "Robotics firm Microintelligence relaunched its offering on 23 November at HK$12.07-15.69, priced at HK$12.07 (the bottom of its range), with subscriptions open 23 November to 1 December and listing on 4 December; it withdrew its October attempt and now seeks up to about HK$585 million. Grey-market trading ran 16:15-18:30 on 3 December, closing up about 94.7% (HKIPOx).",
+  "zh_oneliner": "机器人企业微亿智造于 11 月 23 日重新招股，招股价 12.07 至 15.69 港元，定价 12.07 港元（招股价下限），11 月 23 日至 12 月 1 日认购，12 月 4 日上市；10 月曾撤回上市计划，这次募资上限约 5.85 亿港元。暗盘为 12 月 3 日 16:15–18:30，收涨约 94.7%（HKIPOx 口径）。",
+  "en_title": "Changzhou Microintelligence Co., Ltd. (03275)"
+ },
+ "https://finkit.hk/en/ipo/07672": {
+  "zh_title": "芯德半導體 (07672)",
+  "en_oneliner": "Semiconductor packaging and testing firm Xinde listed on 10 November at an offer range of HK$8.60-9.60. It closed its first day up 28.38%, after rising 13.29% in the grey market.",
+  "zh_oneliner": "半导体封测企业芯德半导体 11 月 10 日上市，招股价 8.60 至 9.60 港元。首日收涨 28.38%，暗盘涨 13.29%。",
+  "en_title": "Jiangsu Xinde Semiconductor Technology Co., Ltd. (07672)"
  },
  "https://finkit.hk/en/ipo/02437": {
   "zh_title": "坦博爾 (02437)",
@@ -11,11 +29,41 @@
   "en_title": "Tanboer Group Co., Ltd. (02437)",
   "en_oneliner": "Outdoor apparel brand Tanboer, known for its down jackets, opened subscriptions on 7 December at HK$9.00-11.00, with subscriptions running 7 December to noon on 10 December and listing on 15 December; each board lot is 500 shares, about HK$5,555 to enter, raising up to about HK$613 million."
  },
- "https://finkit.hk/en/ipo/09941": {
-  "zh_title": "先通醫藥－Ｂ (09941)",
-  "en_oneliner": "Biotech firm Sinotau closed subscriptions at noon on 19 November, priced at HK$52.00 (the bottom of its range), listing 24 November; it focuses on radiopharmaceutical diagnostics and therapies. It closed the grey market down 1.25% at HK$51.35, after opening at HK$76.00.",
-  "zh_oneliner": "创新药企先通医药已于 11 月 19 日中午截止认购，定价 52 港元（招股价区间下限），24 日上市；主攻放射性药物诊断与治疗。暗盘收跌 1.25%（收 51.35 港元），盘初曾涨至 76 港元。",
-  "en_title": "Beijing Sinotau International Pharmaceutical Technology Co., Ltd. (09941)"
+ "https://finkit.hk/en/ipo/09621": {
+  "zh_title": "遠信儲能 (09621)",
+  "en_oneliner": "Energy storage company RelyEZ listed on 9 November at an offer range of HK$8.54-11.10. It closed its first day up 59%, after rising 121.47% in the grey market.",
+  "zh_oneliner": "储能企业远信储能 11 月 9 日上市，招股价 8.54 至 11.10 港元。首日收涨 59%，暗盘涨 121.47%。",
+  "en_title": "RelyEZ Energy Storage Technology Co., Ltd. (09621)"
+ },
+ "https://finkit.hk/en/ipo/02523": {
+  "zh_title": "永康控股 (02523)",
+  "en_oneliner": "Logistics firm Yongkang Holdings has published an offer price of HK$2.44, with the listing date still to be set.",
+  "zh_oneliner": "物流企业永康控股已公布招股价 2.44 港元，上市时间待定。",
+  "en_title": "Yongkang Holdings Limited (02523)"
+ },
+ "https://finkit.hk/en/ipo/00054": {
+  "zh_title": "和美藥業－Ｂ (00054)",
+  "en_oneliner": "Biotech firm Hemay has published an offer range of HK$15.50-18.90, but its listing date has been delayed and the outcome is still pending.",
+  "zh_oneliner": "创新药企和美药业已公布招股价区间 15.50 至 18.90 港元，但上市日期推迟，仍在等招股结果。",
+  "en_title": "Ganzhou Hemay Pharmaceutical Co., Ltd. (00054)"
+ },
+ "https://finkit.hk/en/ipo/07682": {
+  "zh_title": "保濟元和 (07682)",
+  "zh_oneliner": "香港最大中医药集团保濟元和 12 月 8 日起招股，招股价 1.29 至 1.55 港元，12 月 8 日至 12 月 11 日认购，12 月 16 日上市；每手 1,000 股，入场费约 1,566 港元，全球发售 1.45 亿股。",
+  "en_title": "Baojiyuan TCM (07682)",
+  "en_oneliner": "Hong Kong's largest traditional Chinese medicine group, Baojiyuan TCM, opened subscriptions on 8 December at HK$1.29-1.55, with subscriptions running 8 to 11 December and listing on 16 December; each board lot is 1,000 shares, about HK$1,566 to enter, with 145 million shares on offer globally."
+ },
+ "https://finkit.hk/en/ipo/00977": {
+  "zh_title": "酷芯微電子 (00977)",
+  "en_oneliner": "Visual AI chipmaker Kuxin Microelectronics opened subscriptions on 30 November at HK$125.00-131.20, with subscriptions running 30 November to 3 December and listing on 8 December; each board lot is 50 shares, about HK$6,626 to enter. Priced at HK$131.20 (the top of the range). Grey-market trading ran 16:15-18:30 on 7 December, closing at HK$264.40 on Futu, up about 101.52% (AAStocks). It opened its first day at HK$261.60 (+99.39%) and closed at HK$283.00 (+115.70%), a paper gain of about HK$7,590 per board lot.",
+  "zh_oneliner": "视觉 AI 芯片企业酷芯微电子 11 月 30 日起招股，招股价 125.00 至 131.20 港元，11 月 30 日至 12 月 3 日认购，12 月 8 日上市；每手 50 股，入场费约 6,626 港元。定价 131.20 港元（招股价上限）。暗盘为 12 月 7 日 16:15–18:30，富途收 264.40 港元，涨约 101.52%（AAStocks）。首日开盘 261.60 港元（+99.39%），首日收盘 283.00 港元（+115.70%），每手账面赚约 7,590 港元。",
+  "en_title": "Hefei Kuxin Microelectronics Co., Ltd. (00977)"
+ },
+ "https://finkit.hk/en/ipo/02384": {
+  "zh_title": "東山精密 (02384)",
+  "en_oneliner": "Precision manufacturer Dongshan Precision listed on 28 October with an offer price of up to HK$93.80, making printed circuit boards and precision components. It closed its first day down 0.75%, after falling 5.53% in the grey market.",
+  "zh_oneliner": "精密制造企业东山精密 10 月 28 日上市，招股价上限 93.80 港元，做印刷电路板与精密零部件。首日收跌 0.75%，暗盘跌 5.53%。",
+  "en_title": "Suzhou Dongshan Precision Manufacturing Co., Ltd. (02384)"
  },
  "https://finkit.hk/en/ipo/03707": {
   "zh_title": "貝斯特材 (03707)",
@@ -29,17 +77,23 @@
   "zh_oneliner": "中药饮片企业新荷花 11 月 11 日上市，招股价 40.20 至 50.55 港元。首日收涨 71.64%，暗盘涨 23.23%。",
   "en_title": "Sichuan Neautus Traditional Chinese Medicine Co., Ltd. (02206)"
  },
- "https://finkit.hk/en/ipo/06800": {
-  "zh_title": "晶存科技（06800）",
-  "zh_oneliner": "深圳嵌入式存储企业晶存科技 12 月 10 日至 15 日招股，发售价 216 至 230 港元，每手 50 股、入场费约 1.16 万港元，12 月 18 日上市。",
-  "en_title": "Rayson HI-TECH(SZ) Co., Ltd. (06800)",
-  "en_oneliner": "Shenzhen-based embedded-memory maker Rayson HI-TECH opens its offer from 10 to 15 December at HK$216.00–230.00, with a board lot of 50 shares costing about HK$11,616 at the top of the range, and lists on 18 December."
+ "https://finkit.hk/en/ipo/02681": {
+  "zh_title": "宏芯宇 (02681)",
+  "en_oneliner": "Semiconductor firm HOSIN listed on 12 November at an offer range of HK$72.29-82.90. It closed its first day down 0.04%, after falling 0.8% in the grey market.",
+  "zh_oneliner": "半导体企业宏芯宇 11 月 12 日上市，招股价 72.29 至 82.90 港元。首日收跌 0.04%，暗盘跌 0.8%。",
+  "en_title": "HOSIN Electronics Co., Ltd. (02681)"
  },
- "https://finkit.hk/en/ipo/00977": {
-  "zh_title": "酷芯微電子 (00977)",
-  "en_oneliner": "Visual AI chipmaker Kuxin Microelectronics opened subscriptions on 30 November at HK$125.00-131.20, with subscriptions running 30 November to 3 December and listing on 8 December; each board lot is 50 shares, about HK$6,626 to enter. Priced at HK$131.20 (the top of the range). Grey-market trading ran 16:15-18:30 on 7 December, closing at HK$264.40 on Futu, up about 101.52% (AAStocks). It opened its first day at HK$261.60 (+99.39%) and closed at HK$283.00 (+115.70%), a paper gain of about HK$7,590 per board lot.",
-  "zh_oneliner": "视觉 AI 芯片企业酷芯微电子 11 月 30 日起招股，招股价 125.00 至 131.20 港元，11 月 30 日至 12 月 3 日认购，12 月 8 日上市；每手 50 股，入场费约 6,626 港元。定价 131.20 港元（招股价上限）。暗盘为 12 月 7 日 16:15–18:30，富途收 264.40 港元，涨约 101.52%（AAStocks）。首日开盘 261.60 港元（+99.39%），首日收盘 283.00 港元（+115.70%），每手账面赚约 7,590 港元。",
-  "en_title": "Hefei Kuxin Microelectronics Co., Ltd. (00977)"
+ "https://finkit.hk/en/ipo/03364": {
+  "zh_title": "袁記食品 (03364)",
+  "en_oneliner": "Food company Yuen Kee Food Group took subscriptions from 27 November to 2 December, with an offer price of HK$23.00 to HK$28.00, priced at HK$24.48, and lists on 7 December. Grey-market trading ran 16:15–18:30 on 4 December, closing up about 0.5% (Phillip Securities, via Guandian). It opened its first day at HK$25.26 (+3.19%) and closed flat at HK$24.48.",
+  "zh_oneliner": "食品企业袁记食品 11 月 27 日至 12 月 2 日认购，认购已截止，招股价 23.00 至 28.00 港元，定价 24.48 港元，12 月 7 日上市。暗盘为 12 月 4 日 16:15–18:30，收涨约 0.5%（辉立平台，观点网）。首日开盘 25.26 港元（+3.19%），首日收盘 24.48 港元（平收）。",
+  "en_title": "Yuen Kee Food Group Co., Ltd. (03364)"
+ },
+ "https://finkit.hk/en/ipo/09941": {
+  "zh_title": "先通醫藥－Ｂ (09941)",
+  "en_oneliner": "Biotech firm Sinotau closed subscriptions at noon on 19 November, priced at HK$52.00 (the bottom of its range), listing 24 November; it focuses on radiopharmaceutical diagnostics and therapies. It closed the grey market down 1.25% at HK$51.35, after opening at HK$76.00.",
+  "zh_oneliner": "创新药企先通医药已于 11 月 19 日中午截止认购，定价 52 港元（招股价区间下限），24 日上市；主攻放射性药物诊断与治疗。暗盘收跌 1.25%（收 51.35 港元），盘初曾涨至 76 港元。",
+  "en_title": "Beijing Sinotau International Pharmaceutical Technology Co., Ltd. (09941)"
  },
  "https://finkit.hk/en/ipo/02065": {
   "zh_title": "一微科技 (02065)",
@@ -52,60 +106,6 @@
   "en_oneliner": "Tourism company Slender West Lake has published an offer range of HK$3.92-5.07, with the listing date still to be set.",
   "zh_oneliner": "文旅企业瘦西湖文旅已公布招股价区间 3.92 至 5.07 港元，上市时间待定。",
   "en_title": "Jiangsu Slender West Lake Culture and Tourism Co., Ltd. (06157)"
- },
- "https://finkit.hk/en/ipo/03364": {
-  "zh_title": "袁記食品 (03364)",
-  "en_oneliner": "Food company Yuen Kee Food Group took subscriptions from 27 November to 2 December, with an offer price of HK$23.00 to HK$28.00, priced at HK$24.48, and lists on 7 December. Grey-market trading ran 16:15–18:30 on 4 December, closing up about 0.5% (Phillip Securities, via Guandian). It opened its first day at HK$25.26 (+3.19%) and closed flat at HK$24.48.",
-  "zh_oneliner": "食品企业袁记食品 11 月 27 日至 12 月 2 日认购，认购已截止，招股价 23.00 至 28.00 港元，定价 24.48 港元，12 月 7 日上市。暗盘为 12 月 4 日 16:15–18:30，收涨约 0.5%（辉立平台，观点网）。首日开盘 25.26 港元（+3.19%），首日收盘 24.48 港元（平收）。",
-  "en_title": "Yuen Kee Food Group Co., Ltd. (03364)"
- },
- "https://finkit.hk/en/ipo/09917": {
-  "zh_title": "登臨科技－Ｐ (09917)",
-  "en_oneliner": "Semiconductor firm Denglin listed on 10 November at an offer range of HK$231.00-288.00, the highest pricing among this batch of listings. It closed its first day down 7.79%, after falling 4.24% in the grey market.",
-  "zh_oneliner": "半导体企业登临科技 11 月 10 日上市，招股价 231 至 288 港元，定价是这批新股里最高的。首日收跌 7.79%，暗盘跌 4.24%。",
-  "en_title": "Suzhou Denglin Technology Co., Ltd. (09917)"
- },
- "https://finkit.hk/en/ipo/02523": {
-  "zh_title": "永康控股 (02523)",
-  "en_oneliner": "Logistics firm Yongkang Holdings has published an offer price of HK$2.44, with the listing date still to be set.",
-  "zh_oneliner": "物流企业永康控股已公布招股价 2.44 港元，上市时间待定。",
-  "en_title": "Yongkang Holdings Limited (02523)"
- },
- "https://finkit.hk/en/ipo/02384": {
-  "zh_title": "東山精密 (02384)",
-  "en_oneliner": "Precision manufacturer Dongshan Precision listed on 28 October with an offer price of up to HK$93.80, making printed circuit boards and precision components. It closed its first day down 0.75%, after falling 5.53% in the grey market.",
-  "zh_oneliner": "精密制造企业东山精密 10 月 28 日上市，招股价上限 93.80 港元，做印刷电路板与精密零部件。首日收跌 0.75%，暗盘跌 5.53%。",
-  "en_title": "Suzhou Dongshan Precision Manufacturing Co., Ltd. (02384)"
- },
- "https://finkit.hk/en/ipo/07672": {
-  "zh_title": "芯德半導體 (07672)",
-  "en_oneliner": "Semiconductor packaging and testing firm Xinde listed on 10 November at an offer range of HK$8.60-9.60. It closed its first day up 28.38%, after rising 13.29% in the grey market.",
-  "zh_oneliner": "半导体封测企业芯德半导体 11 月 10 日上市，招股价 8.60 至 9.60 港元。首日收涨 28.38%，暗盘涨 13.29%。",
-  "en_title": "Jiangsu Xinde Semiconductor Technology Co., Ltd. (07672)"
- },
- "https://finkit.hk/en/ipo/03275": {
-  "zh_title": "微億智造 (03275)",
-  "en_oneliner": "Robotics firm Microintelligence relaunched its offering on 23 November at HK$12.07-15.69, priced at HK$12.07 (the bottom of its range), with subscriptions open 23 November to 1 December and listing on 4 December; it withdrew its October attempt and now seeks up to about HK$585 million. Grey-market trading ran 16:15-18:30 on 3 December, closing up about 94.7% (HKIPOx).",
-  "zh_oneliner": "机器人企业微亿智造于 11 月 23 日重新招股，招股价 12.07 至 15.69 港元，定价 12.07 港元（招股价下限），11 月 23 日至 12 月 1 日认购，12 月 4 日上市；10 月曾撤回上市计划，这次募资上限约 5.85 亿港元。暗盘为 12 月 3 日 16:15–18:30，收涨约 94.7%（HKIPOx 口径）。",
-  "en_title": "Changzhou Microintelligence Co., Ltd. (03275)"
- },
- "https://finkit.hk/en/ipo/02681": {
-  "zh_title": "宏芯宇 (02681)",
-  "en_oneliner": "Semiconductor firm HOSIN listed on 12 November at an offer range of HK$72.29-82.90. It closed its first day down 0.04%, after falling 0.8% in the grey market.",
-  "zh_oneliner": "半导体企业宏芯宇 11 月 12 日上市，招股价 72.29 至 82.90 港元。首日收跌 0.04%，暗盘跌 0.8%。",
-  "en_title": "HOSIN Electronics Co., Ltd. (02681)"
- },
- "https://finkit.hk/en/ipo/00054": {
-  "zh_title": "和美藥業－Ｂ (00054)",
-  "en_oneliner": "Biotech firm Hemay has published an offer range of HK$15.50-18.90, but its listing date has been delayed and the outcome is still pending.",
-  "zh_oneliner": "创新药企和美药业已公布招股价区间 15.50 至 18.90 港元，但上市日期推迟，仍在等招股结果。",
-  "en_title": "Ganzhou Hemay Pharmaceutical Co., Ltd. (00054)"
- },
- "https://finkit.hk/en/ipo/07682": {
-  "zh_title": "保濟元和 (07682)",
-  "zh_oneliner": "香港最大中医药集团保濟元和 12 月 8 日起招股，招股价 1.29 至 1.55 港元，12 月 8 日至 12 月 11 日认购，12 月 16 日上市；每手 1,000 股，入场费约 1,566 港元，全球发售 1.45 亿股。",
-  "en_title": "Baojiyuan TCM (07682)",
-  "en_oneliner": "Hong Kong's largest traditional Chinese medicine group, Baojiyuan TCM, opened subscriptions on 8 December at HK$1.29-1.55, with subscriptions running 8 to 11 December and listing on 16 December; each board lot is 1,000 shares, about HK$1,566 to enter, with 145 million shares on offer globally."
  },
  "https://finkit.hk/en/ipo/06935": {
   "zh_title": "國星宇航 (06935)",
