@@ -115,7 +115,7 @@ cd {{WORK_DIR}} && python3 tools/generate.py
   一句话简介、页头时间是当前时间、页面上无源站摘要文字、页脚品牌与链接正确。
   英文版自查：`en/index.html` 标题与简介全英文、无中文简介泄露；
   `en/data/hot.json` 里 0 个 `zh_*` 键，`data/hot.json` 里 0 个 `en_*` 键；
-  中英各抽一页有 hreflang 三元组（`zh-CN` / `en` / `x-default` 指向英文树）。
+  中英各抽一页有 hreflang 三元组（`zh-CN` / `en` / `x-default` 指向中文树）。
 - 再跑一次 `python3 tools/generate.py --daily`，确认日报能出（`data/daily.json`、
   `daily.html`），期号为 1。
 
@@ -192,7 +192,7 @@ python3 ~/workspace/custom-connectors/custom.cloudflare/bin/cf.py deploy \
 每轮生成自动产出，全部取自 `config.json`，不要手改生成物（下轮生成会覆盖）：
 
 - **全站 head**：`canonical`、hreflang 三元组（`zh-CN` + `en` + `x-default`，
-  `x-default` 指向英文树）、`robots` meta、RSS 发现链接、WebSite JSON-LD
+  `x-default` 指向中文树）、`robots` meta、RSS 发现链接、WebSite JSON-LD
   （`inLanguage` 按语言树取 `zh-CN` / `en`）；英文页 canonical 指向自身。
 - **`robots.txt`**：点名放行 GPTBot、ClaudeBot、PerplexityBot 等 AI 爬虫，
   屏蔽 Bytespider 与 PetalBot；站名、规范域名、镜像行取自 `site.name` /
@@ -213,7 +213,7 @@ python3 ~/workspace/custom-connectors/custom.cloudflare/bin/cf.py deploy \
 两条硬规则：
 
 1. **hreflang 三元组由生成器自动写，绝不手改**——双语版确实有英文树，
-   每页的 `zh-CN` / `en` / `x-default`（指向英文树）互链是真实的。
+   每页的 `zh-CN` / `en` / `x-default`（指向中文树）互链是真实的。
    不要删掉其中任何一元，也不要给没有对应英文页的页面硬加互链。
 2. **不加站长平台验证文件**——Google / Bing / 百度等验证码没拿到之前，
    不要新建任何验证文件，等用户给验证码再加。

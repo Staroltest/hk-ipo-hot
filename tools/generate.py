@@ -2465,13 +2465,15 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
               extra_head="", lang="zh", rel_path=None):
     """rel_path：本页在语言树内的相对路径（'' 为树首页）；传了才挂三件套 hreflang
     与语言切换/自动跳转（geo-audit 等无对应页的页面不传，走旧的两件套）。
-    canonical 默认值保持旧行为：中文页无 canonical 参数时指向站根（all.html 的
-    旧 canonical 仍指向站根，不在此次改动里修）；英文页默认指向 en/ 树内同路径。"""
+    canonical 默认值：传了 rel_path 时指向本语言树内同路径（中文首页
+    rel_path='' 即站根）；没传 rel_path 的旧页面中文指向站根、英文指向 en/。"""
     site_url = site.get("url", "")
     if canonical:
         canon = canonical
     elif lang == "en":
         canon = site_url + "/en/" + (rel_path or "")
+    elif rel_path is not None:
+        canon = site_url + "/" + rel_path
     else:
         canon = site_url + "/"
     alt_href = _alt_lang_href(lang, rel_path)
@@ -2480,7 +2482,7 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
         en_url = site_url + "/en/" + rel_path
         hreflang = (f'<link rel="alternate" hreflang="zh-CN" href="{esc(zh_url)}">\n'
                     f'<link rel="alternate" hreflang="en" href="{esc(en_url)}">\n'
-                    f'<link rel="alternate" hreflang="x-default" href="{esc(en_url)}">\n')
+                    f'<link rel="alternate" hreflang="x-default" href="{esc(zh_url)}">\n')
     else:
         hreflang = (f'<link rel="alternate" hreflang="zh-CN" href="{esc(canon)}">\n'
                     f'<link rel="alternate" hreflang="x-default" href="{esc(canon)}">\n')
@@ -3660,7 +3662,8 @@ def load_period_archive(dirpath):
 # 搜索引擎与 AI 引用用的生成物：robots.txt、sitemap.xml、llms.txt、geo-audit。
 # 全部取自 config.json，不写死任何站名、域名与端点；mirror_url / mcp_url
 # 为空时对应行段直接省略，不输出占位 URL。每页 hreflang 写三元组
-# （zh-CN + en + x-default，x-default 指向英文树），因为双语版确实有英文页。
+# （zh-CN + en + x-default，x-default 指向中文树：本站主受众是中文散户，
+# 默认语言信号给中文版，避免搜索引擎只收录英文页）。
 
 def _sitemap_lastmod(sub, fn, default):
     """按存档文件名推算真实 lastmod：daily=YYYY-MM-DD，monthly=当月 1 日，
