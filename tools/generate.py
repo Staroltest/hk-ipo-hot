@@ -4667,6 +4667,11 @@ def main():
         tag_counts.append((label, slug, len(tag_items[label])))
         with open(os.path.join(topics_dir, slug + ".html"), "w", encoding="utf-8") as f:
             f.write(render_topic(site, label, slug, [pub_item(it) for it in items]))
+    # 标签消失时删掉旧主题页，避免留孤儿页在线上（不在 sitemap/索引里却还能打开）
+    _live_slugs = {slug for _l, slug, _n in tag_counts}
+    for _fn in os.listdir(topics_dir):
+        if _fn.endswith(".html") and _fn[:-5] not in _live_slugs:
+            os.remove(os.path.join(topics_dir, _fn))
     with open(os.path.join(root, "topics.html"), "w", encoding="utf-8") as f:
         f.write(render_topics_index(site, tag_counts))
     # 英文版主题页：同一批 slug，英文标签
@@ -4683,6 +4688,10 @@ def main():
         tag_counts_en.append((label, slug, len(tag_items_en[label])))
         with open(os.path.join(en_topics_dir, slug + ".html"), "w", encoding="utf-8") as f:
             f.write(render_topic(site, label, slug, [pub_item_en(it) for it in items], lang="en"))
+    _live_slugs_en = {slug for _l, slug, _n in tag_counts_en}
+    for _fn in os.listdir(en_topics_dir):
+        if _fn.endswith(".html") and _fn[:-5] not in _live_slugs_en:
+            os.remove(os.path.join(en_topics_dir, _fn))
     with open(os.path.join(en_root, "topics.html"), "w", encoding="utf-8") as f:
         f.write(render_topics_index(site, tag_counts_en, lang="en"))
 
