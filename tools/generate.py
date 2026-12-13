@@ -4140,6 +4140,52 @@ def _hkipox_additions(it):
     return "", ""
 
 
+_TAG_LINK_RE = re.compile(
+    r'<a class="tag" href="((?:\.\./)*topics/[^"/]+\.html)">(.*?)</a>')
+
+
+def strip_dead_topic_links(root):
+    """把指向已删除主题页的标签链接降级为纯文本标签。
+
+    主题页只按 30 天库里的活标签生成，标签消失时旧主题页会被删掉；
+    但过期条目的详情页和周/月存档页是永久链接、不再重生成，里面还留着
+    指向已删主题页的标签链接（2026-12-12 删 debut 孤儿页后留下 72 处）。
+    每轮生成末尾扫一遍全站 html：目标文件不存在的标签链接改成 span，
+    标签文字保留。JS 动态渲染的标签不在此列（活条目的主题页必然存在）。
+    返回改掉的链接数。
+    """
+    fixed = 0
+    for dirpath, _dirs, files in os.walk(root):
+        if os.sep + "data" in dirpath:
+            continue
+        for fn in files:
+            if not fn.endswith(".html"):
+                continue
+            path = os.path.join(dirpath, fn)
+            with open(path, encoding="utf-8") as f:
+                text = f.read()
+            if "topics/" not in text:
+                continue
+
+            def _repl(m, _dir=dirpath):
+                target = os.path.normpath(os.path.join(_dir, m.group(1)))
+                if os.path.exists(target):
+                    return m.group(0)
+                return '<span class="tag">%s</span>' % m.group(2)
+
+            new_text, n = _TAG_LINK_RE.subn(_repl, text)
+            # subn 数的是全部匹配，只统计真正改掉的（目标不存在的）
+            changed = sum(
+                1 for m in _TAG_LINK_RE.finditer(text)
+                if not os.path.exists(
+                    os.path.normpath(os.path.join(dirpath, m.group(1)))))
+            if changed:
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(new_text)
+                fixed += changed
+    return fixed
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--daily", action="store_true", help="同时产出当日日报")
@@ -5123,6 +5169,10 @@ def main():
         n_items += 1
     print(f"items: {n_items} detail pages (x2 trees)")
     print(f"en: {len(tag_counts_en)} topics, {len(en_day_index)} day files")
+    # 过期详情页/存档页里指向已删主题页的标签链接降级为纯文本（见函数注释）
+    n_dead = strip_dead_topic_links(root)
+    if n_dead:
+        print(f"dead topic links stripped: {n_dead}")
     # --- /geo-audit 自检页 + 数据（SEO/GEO：每轮生成后自检，日报复用同一份数据）---
     geo_html, geo_data = build_geo_audit(site, root, site_url, today_iso)
     with open(os.path.join(root, "geo-audit.html"), "w", encoding="utf-8") as f:
