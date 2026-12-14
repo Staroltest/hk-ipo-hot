@@ -5,7 +5,7 @@
  "date": "December 15, 2026",
  "date_iso": "2026-12-15",
  "issue": 29,
- "generated_at": "2026-12-14T22:21:30.634989+00:00",
+ "generated_at": "2026-12-14T23:28:14.975387+00:00",
  "summary": "3 items collected in the past 24 hours, 3 picks (Grey market 1, Subscribing 1, Listed today 1). Headline: Baojiyuan TCM (07682).",
  "items": [
   {
@@ -27,9 +27,9 @@
    "reason": "Covers Grey market and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 111.9,
+   "hot_score": 110.8,
    "prev_rank": 2,
-   "prev_hot_score": 117.8
+   "prev_hot_score": 110.9
   },
   {
    "id": "a4e811059e27a4d2449314c0c66a5c3d72550519",
@@ -52,9 +52,9 @@
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 174.9,
+   "hot_score": 173.1,
    "prev_rank": 1,
-   "prev_hot_score": 184.1
+   "prev_hot_score": 173.3
   },
   {
    "id": "b55c6f7065562d40703ddcfa3cd0682fe51e3173",
@@ -64,7 +64,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-14T16:00:00+00:00",
    "en_title": "Tanboer Group Co., Ltd. (02437)",
-   "en_oneliner": "Outdoor apparel brand Tanboer, known for its down jackets, opened subscriptions on 7 December at HK$9.00-11.00, with subscriptions running 7 December to noon on 10 December; priced at HK$11.00, the top of the range, with grey-market trading on 14 December from 16:15 to 18:30 and listing on 15 December; each board lot is 500 shares, about HK$5,555 to enter, raising up to about HK$613 million. Grey-market trading closed at HK$10.82, about 1.6% below the offer price, a paper loss of about HK$90 per board lot. Oversubscribed about 218.54 times.",
+   "en_oneliner": "Outdoor apparel brand Tanboer, known for its down jackets, opened subscriptions on 7 December at HK$9.00-11.00, with subscriptions running 7 December to noon on 10 December; priced at HK$11.00, the top of the range, with grey-market trading on 14 December from 16:15 to 18:30 and listing on 15 December; each board lot is 500 shares, about HK$5,555 to enter, raising up to about HK$613 million. Grey-market trading closed at HK$10.82, about 1.6% below the offer price, a paper loss of about HK$90 per board lot. Allotment results: a 10% one-lot success rate from about 37,011 valid applications. Oversubscribed about 293.80 times.",
    "category": "listed-today",
    "category_label": "Listed today",
    "tier": "T2",
@@ -76,9 +76,9 @@
    "reason": "Covers Listing and Offer price · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 84.8,
+   "hot_score": 84.0,
    "prev_rank": 3,
-   "prev_hot_score": 94.2
+   "prev_hot_score": 84.1
   }
  ]
 }
