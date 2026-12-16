@@ -5,7 +5,7 @@
  "date": "December 17, 2026",
  "date_iso": "2026-12-17",
  "issue": 31,
- "generated_at": "2026-12-16T22:21:19.368291+00:00",
+ "generated_at": "2026-12-16T23:27:38.569109+00:00",
  "summary": "1 items collected in the past 24 hours, 1 picks (Grey market 1). Headline: Rayson HI-TECH(SZ) Co., Ltd. (06800).",
  "items": [
   {
@@ -16,7 +16,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-17T16:00:00+00:00",
    "en_title": "Rayson HI-TECH(SZ) Co., Ltd. (06800)",
-   "en_oneliner": "Shenzhen-based embedded-memory maker Rayson HI-TECH opens its offer from 10 to 15 December at HK$216.00–230.00, with a board lot of 50 shares costing about HK$11,616 at the top of the range, and lists on 18 December. Oversubscribed about 432.46 times.",
+   "en_oneliner": "Shenzhen-based embedded-memory maker Rayson HI-TECH offered shares from 10 to 15 December at HK$216.00–230.00, with a board lot of 50 shares costing about HK$11,616 at the top of the range; grey-market trading is on 17 December, allotment results are due by 11 p.m. that evening, and listing is on 18 December. Oversubscribed about 432.46 times.",
    "category": "grey-market",
    "category_label": "Grey market",
    "tier": "T2",
@@ -29,9 +29,9 @@
    "reason": "Covers Grey market and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 111.9,
+   "hot_score": 110.8,
    "prev_rank": 1,
-   "prev_hot_score": 112.9
+   "prev_hot_score": 110.9
   }
  ]
 }

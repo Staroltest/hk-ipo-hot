@@ -5,7 +5,7 @@
  "date": "2026年12月17日",
  "date_iso": "2026-12-17",
  "issue": 5,
- "generated_at": "2026-12-16T22:21:19.368291+00:00",
+ "generated_at": "2026-12-16T23:27:38.569109+00:00",
  "summary": "过去 7 天共收录 3 条动态，精选 3 条（暗盘 1 条、首日表现 2 条）。头条：晶存科技（06800）。",
  "items": [
   {
@@ -16,7 +16,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-17T16:00:00+00:00",
    "zh_title": "晶存科技（06800）",
-   "zh_oneliner": "深圳嵌入式存储企业晶存科技 12 月 10 日至 15 日招股，发售价 216 至 230 港元，每手 50 股、入场费约 1.16 万港元，12 月 18 日上市。认购约 432.46 倍。",
+   "zh_oneliner": "深圳嵌入式存储企业晶存科技 12 月 10 日至 15 日招股，发售价 216 至 230 港元，每手 50 股、入场费约 1.16 万港元；12 月 17 日暗盘、配发结果预计今晚 23:00 前公布，12 月 18 日上市。认购约 432.46 倍。",
    "category": "grey-market",
    "category_label": "暗盘",
    "tier": "T2",
@@ -29,9 +29,9 @@
    "reason": "涉及暗盘与上市 · 6 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 111.9,
+   "hot_score": 110.8,
    "prev_rank": 1,
-   "prev_hot_score": 112.9
+   "prev_hot_score": 110.9
   },
   {
    "id": "b55c6f7065562d40703ddcfa3cd0682fe51e3173",
@@ -53,9 +53,9 @@
    "reason": "涉及上市与招股价 · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 45.2,
+   "hot_score": 44.8,
    "prev_rank": 3,
-   "prev_hot_score": 45.6
+   "prev_hot_score": 44.8
   },
   {
    "id": "0aa2f116a9aba56d040085932fd58309d20d2ff8",
@@ -76,9 +76,9 @@
    "reason": "涉及上市与招股价 · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 56.6,
+   "hot_score": 56.0,
    "prev_rank": 2,
-   "prev_hot_score": 57.0
+   "prev_hot_score": 56.0
   }
  ]
 }
