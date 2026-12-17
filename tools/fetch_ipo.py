@@ -519,6 +519,16 @@ def fetch_ipo_items(src, now):
            if "ETF" not in (it["name_en"] or "").upper()
            and "ETF" not in (it["sector"] or "").upper()]
     n_etf = len(raw_all) - len(raw)
+    # 无上市日且无招股期的卡片是延期/推迟的旧股（FinKit 标「待披露」，
+    # 如 2026-12-17 的 00054/06157/02523，上市分别于 11 月/10 月推迟）：
+    # 成条后 published 只能取抓取时间，会以「24 小时内」假新鲜混进
+    # 精选与日报。重新招股时卡片会带回招股期/上市日，届时自动收录。
+    n_stale = len(raw)
+    raw = [it for it in raw
+           if it["listing"] or (it.get("offer_start") and it.get("offer_end"))]
+    n_stale -= len(raw)
+    if n_stale:
+        print("finkit: %d dateless (delayed/postponed) cards skipped" % n_stale)
     raw = fetch_grey_dates(raw, today)
     rows, matched, checked = verify_hkex(raw)
     hkex_map = _HKEX_CACHE.get("map", {})
