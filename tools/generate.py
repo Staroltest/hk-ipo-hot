@@ -4136,6 +4136,11 @@ def _hkipox_additions(it):
             ("subscribing", "upcoming", "grey-market", "listed-today")
             and "倍" not in zh):  # “倍”是补句的标志词；简介正文本身含“认购”二字时不能用“认购”去重
         v = mult[:-1] if mult.endswith("x") else mult
+        if perf.get("multiple_source") == "vbkr":
+            # vbkr 是華盛預計孖展倍數，與 HKIPOx 匯總口徑不同，句中必須標明，
+            # 不能與匯總倍數混寫成同一個「认购约 X 倍」。
+            return ("华盛孖展认购约 %s 倍。" % v,
+                    "Margin subscriptions via Valuable Capital are about %s times." % v)
         return ("认购约 %s 倍。" % v, "Oversubscribed about %s times." % v)
     return "", ""
 
@@ -4408,6 +4413,32 @@ def main():
     # 补 vbkr 預計孖展倍數；守卫与合并循环一致：无已存值才补，已存
     # vbkr 值只涨不跌，已存 HKIPOx 值永不被 vbkr 覆盖，暗盘/上市/
     # 首日分类（配发已定案）一律不碰。
+    # 同理先补 HKIPOx 汇总倍数：手动补录条目不在新抓列表里，HKIPOx
+    # 恢复可达后新值也挂不上，会一直停在 vbkr 孖展旧值（2026-12-19
+    # 轮 03917/09875）。HKIPOx 新值永远赢、清掉 multiple_source；
+    # 只碰招股中/即将上市，配发定案分类不碰（冻结 guard 同上）。
+    try:
+        from fetch_ipo import hkipox_perf
+        _hk_perf = hkipox_perf()
+    except Exception:
+        _hk_perf = {}
+    if _hk_perf:
+        for _old in history.values():
+            if _old.get("category") not in ("subscribing", "upcoming"):
+                continue
+            _m = re.search(r"/(\d{5})(?:[/?#]|$)", _old.get("link") or "")
+            _p = _hk_perf.get(_m.group(1)) if _m else None
+            if not _p or not _p.get("multiple"):
+                continue
+            _hk = dict(_old.get("hkipox") or {})
+            if (_hk.get("multiple") == _p["multiple"]
+                    and not _hk.get("multiple_source")):
+                continue
+            _hk["multiple"] = _p["multiple"]
+            _hk.pop("multiple_source", None)
+            _old["hkipox"] = _hk
+            print("multiple backfill hkipox: %s %s"
+                  % (_m.group(1), _p["multiple"]))
     try:
         from fetch_ipo import vbkr_multiples
         _vbkr_mult = vbkr_multiples()

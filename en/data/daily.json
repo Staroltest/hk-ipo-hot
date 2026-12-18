@@ -5,7 +5,7 @@
  "date": "December 19, 2026",
  "date_iso": "2026-12-19",
  "issue": 33,
- "generated_at": "2026-12-18T22:21:34.348259+00:00",
+ "generated_at": "2026-12-18T23:32:01.550708+00:00",
  "summary": "2 items collected in the past 24 hours, 2 picks (Subscribing 2). Headline: Kunlun New Energy Material Technology (Yichang) Co., Ltd. (03917).",
  "items": [
   {
@@ -16,7 +16,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-28T16:00:00+00:00",
    "en_title": "Kunlun New Energy Material Technology (Yichang) Co., Ltd. (03917)",
-   "en_oneliner": "Lithium-battery electrolyte maker Kunlun New Materials opened subscriptions on 18 December at a fixed offer price of HK$9.03 per share, with a board lot of 500 shares and an entry fee of about HK$4,561; about 44.68 million H shares are on offer globally, subscriptions close at noon on 23 December and listing is on 29 December, with China Securities International and Ping An Securities (Hong Kong) as joint sponsors. Oversubscribed about 14.29 times.",
+   "en_oneliner": "Lithium-battery electrolyte maker Kunlun New Materials opened subscriptions on 18 December at a fixed offer price of HK$9.03 per share, with a board lot of 500 shares and an entry fee of about HK$4,561; about 44.68 million H shares are on offer globally, subscriptions close at noon on 23 December and listing is on 29 December, with China Securities International and Ping An Securities (Hong Kong) as joint sponsors. Oversubscribed about 14.7 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -29,9 +29,9 @@
    "reason": "Covers Subscription and Sponsor · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 834.0,
+   "hot_score": 824.9,
    "prev_rank": 1,
-   "prev_hot_score": 871.3
+   "prev_hot_score": 825.1
   },
   {
    "id": "93face488c1f12832751b25199bb387031a8d468",
@@ -41,7 +41,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-28T16:00:00+00:00",
    "en_title": "Yaoxin Micro (09875)",
-   "en_oneliner": "Power-device and audio-chip supplier Yaoxin Micro opened subscriptions on 18 December at HK$25.00-32.00 per share, with a board lot of 100 shares and an entry fee of about HK$3,232; about 18.94 million H shares are on offer globally, subscriptions close on 23 December and listing is on 29 December, with Huatai International and China Merchants Securities International as joint sponsors. Oversubscribed about 53.69 times.",
+   "en_oneliner": "Power-device and audio-chip supplier Yaoxin Micro opened subscriptions on 18 December at HK$25.00-32.00 per share, with a board lot of 100 shares and an entry fee of about HK$3,232; about 18.94 million H shares are on offer globally, subscriptions close on 23 December and listing is on 29 December, with Huatai International and China Merchants Securities International as joint sponsors. Oversubscribed about 54.84 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -54,9 +54,9 @@
    "reason": "Covers Subscription and Sponsor · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 834.0,
+   "hot_score": 824.9,
    "prev_rank": 2,
-   "prev_hot_score": 871.3
+   "prev_hot_score": 825.1
   }
  ]
 }

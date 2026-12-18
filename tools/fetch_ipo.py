@@ -500,6 +500,15 @@ def _load_hkipox(today):
         return {}
 
 
+def hkipox_perf():
+    """本轮已抓到的 HKIPOx 三表 {code: {multiple, grey, first_day}}；
+    generate.py 用它给 FinKit 未收录、手动补录的招股中条目补 HKIPOx
+    汇总倍数——这类条目不在新抓列表里，只靠 vbkr 回退会停在孖展口径
+    旧值（2026-12-19 轮：03917/09875 站上 14.29/53.69x，HKIPOx 已
+    14.7/54.84x）。HKIPOx 本轮失败时缓存为空，返回 {}。"""
+    return {k: dict(v) for k, v in _HKIPOX_CACHE.items()}
+
+
 def fetch_ipo_items(src, now):
     """generate.py 的入口：按 sources.json 的源返回条目列表。"""
     today = now.astimezone(CST).date()
