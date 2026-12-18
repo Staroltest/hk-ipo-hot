@@ -352,6 +352,14 @@ def parse_vbkr_multiples(body):
     return out
 
 
+def vbkr_multiples():
+    """本轮已抓到的 vbkr 預計孖展倍數 {code: '14.29x'}（verify_vbkr
+    填充缓存）；generate.py 用它给 FinKit 未收录、手动补录的招股中
+    条目补倍数——这类条目不在新抓列表里，fetch 内的回退挂不上
+    （2026-12-19 轮：03917/09875 招股第二天倍数仍为空）。"""
+    return dict(_VBKR_CACHE.get("multiples", {}))
+
+
 def verify_vbkr(finkit_items):
     """用 vbkr 待上市表核对 FinKit 的待上市上市日；取不到时静默跳过。
     返回 (rows, matched, checked, extra_codes)：extra 为 vbkr 有、

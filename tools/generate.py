@@ -4402,6 +4402,40 @@ def main():
                 entry["summary_full"] = it["summary_full"]
             enrich_store_item(entry)
             history[it["id"]] = entry
+    # vbkr 倍数补挂手动补录条目：FinKit 未收录的新股（如 2026-12-18 的
+    # 03917/09875）不在新抓列表里，fetch_ipo 内的 vbkr 回退挂不上，
+    # 招股期内倍数会一直为空。这里按代码给招股中/即将上市的存量条目
+    # 补 vbkr 預計孖展倍數；守卫与合并循环一致：无已存值才补，已存
+    # vbkr 值只涨不跌，已存 HKIPOx 值永不被 vbkr 覆盖，暗盘/上市/
+    # 首日分类（配发已定案）一律不碰。
+    try:
+        from fetch_ipo import vbkr_multiples
+        _vbkr_mult = vbkr_multiples()
+    except Exception:
+        _vbkr_mult = {}
+    if _vbkr_mult:
+        for _old in history.values():
+            if _old.get("category") not in ("subscribing", "upcoming"):
+                continue
+            _m = re.search(r"/(\d{5})(?:[/?#]|$)", _old.get("link") or "")
+            _fresh = _vbkr_mult.get(_m.group(1)) if _m else None
+            if not _fresh:
+                continue
+            _hk = dict(_old.get("hkipox") or {})
+            _old_m = _hk.get("multiple")
+            if _old_m and _hk.get("multiple_source") != "vbkr":
+                continue
+            if _old_m:
+                try:
+                    if float(str(_fresh).rstrip("x")) <= \
+                            float(str(_old_m).rstrip("x")):
+                        continue
+                except ValueError:
+                    continue
+            _hk["multiple"] = _fresh
+            _hk["multiple_source"] = "vbkr"
+            _old["hkipox"] = _hk
+            print("multiple backfill vbkr: %s %s" % (_m.group(1), _fresh))
     # 淘汰超过 history_days 的旧条目
     cutoff_hist = now - timedelta(days=sc["history_days"])
     history = {k: v for k, v in history.items()
