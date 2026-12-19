@@ -239,7 +239,7 @@ def classify(item, categories, fallback):
 def score(item, cfg, now):
     sc = cfg["scoring"]
     total = sc["base"]
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)  # 未来日期（上市日锚点）年龄钳到 0，防负年龄放大热度
     for rule in sc["recency"]:
         if age_h <= rule["max_hours"]:
             total += rule["bonus"]
@@ -372,7 +372,7 @@ def reason_for(item, cfg, now):
     labels = labels_for(item, cfg)
     if labels:
         parts.append("涉及" + "与".join(labels[:2]))
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)  # 未来日期（上市日锚点）年龄钳到 0，防负年龄放大热度
     if age_h <= 6:
         parts.append("6 小时内发布")
     elif age_h <= 24:
@@ -390,7 +390,7 @@ def reason_for_en(item, cfg, now):
     labels = labels_for_en(item, cfg)
     if labels:
         parts.append("Covers " + " and ".join(labels[:2]))
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)  # 未来日期（上市日锚点）年龄钳到 0，防负年龄放大热度
     if age_h <= 6:
         parts.append("Published within 6 hours")
     elif age_h <= 24:
@@ -1710,7 +1710,7 @@ function computeMeta(it){
   var score=0,reason='';
   if(IH_CFG){
     var pub=new Date(it.published);
-    var ageH=(Date.now()-pub.getTime())/3600000;
+    var ageH=Math.max(0,(Date.now()-pub.getTime())/3600000);
     score=IH_CFG.base;
     for(var i=0;i<IH_CFG.recency.length;i++){
       var r=IH_CFG.recency[i];
@@ -4531,7 +4531,7 @@ def main():
 
     last_7d = [it for it in live if (now - it["_pub"]) <= timedelta(days=sc["hot_days"])]
     for it in last_7d:
-        age_days = (now - it["_pub"]).total_seconds() / 86400.0
+        age_days = max(0.0, (now - it["_pub"]).total_seconds() / 86400.0)  # 同上：负年龄会让衰减变放大
         it["hot_score"] = round(it["score"] * (sc["decay_base"] ** age_days), 1)
     hot = dedup_topics(sorted(last_7d, key=lambda x: x["hot_score"], reverse=True))[:sc["hot_top"]]
     timeline = sorted(last_7d, key=lambda x: x["_pub"], reverse=True)[:sc["timeline_max"]]
