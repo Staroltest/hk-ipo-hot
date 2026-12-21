@@ -5,7 +5,7 @@
  "date": "2026年12月22日",
  "date_iso": "2026-12-22",
  "issue": 2,
- "generated_at": "2026-12-21T22:24:05.858780+00:00",
+ "generated_at": "2026-12-21T23:28:36.703884+00:00",
  "summary": "过去 30 天共收录 14 条动态，精选 10 条（招股中 6 条、首日表现 4 条）。头条：昆侖新材 (03917)。",
  "items": [
   {
@@ -78,10 +78,10 @@
    "score": 90,
    "reason": "涉及认购与上市 · 6 小时内发布",
    "is_new": true,
-   "trend": "new",
+   "trend": "same",
    "hot_score": 90.0,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "prev_rank": 3,
+   "prev_hot_score": 90.0
   },
   {
    "id": "7440ccc0431063d38274252230bac416e4679c05",
@@ -103,10 +103,10 @@
    "score": 90,
    "reason": "涉及认购与上市 · 6 小时内发布",
    "is_new": true,
-   "trend": "new",
+   "trend": "same",
    "hot_score": 90.0,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "prev_rank": 4,
+   "prev_hot_score": 90.0
   },
   {
    "id": "032a8e45d9e53307f0e1c403b8609f2be1bc7abb",
@@ -128,10 +128,10 @@
    "score": 90,
    "reason": "涉及认购与上市 · 6 小时内发布",
    "is_new": true,
-   "trend": "new",
+   "trend": "same",
    "hot_score": 90.0,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "prev_rank": 5,
+   "prev_hot_score": 90.0
   },
   {
    "id": "5a1fdae33befa72be8b4ea2ca6340a3ff5aa0121",
@@ -153,10 +153,10 @@
    "score": 90,
    "reason": "涉及认购与上市 · 6 小时内发布",
    "is_new": true,
-   "trend": "new",
+   "trend": "same",
    "hot_score": 90.0,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "prev_rank": 6,
+   "prev_hot_score": 90.0
   },
   {
    "id": "876e3441adc79ae23f60d8cce20951343453dd4c",
