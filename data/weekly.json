@@ -5,7 +5,7 @@
  "date": "2026年12月23日",
  "date_iso": "2026-12-23",
  "issue": 6,
- "generated_at": "2026-12-22T22:21:23.623054+00:00",
+ "generated_at": "2026-12-22T23:28:03.012265+00:00",
  "summary": "过去 7 天共收录 7 条动态，精选 7 条（招股中 6 条、首日表现 1 条）。头条：昆侖新材 (03917)。",
  "items": [
   {
@@ -179,9 +179,9 @@
    "reason": "涉及上市与招股价 · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 20.1,
+   "hot_score": 19.9,
    "prev_rank": 7,
-   "prev_hot_score": 21.2
+   "prev_hot_score": 20.0
   }
  ]
 }
