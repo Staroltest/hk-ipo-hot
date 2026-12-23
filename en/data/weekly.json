@@ -2,11 +2,11 @@
  "kind": "weekly",
  "key": "2026-W52",
  "label": "Week 52, 2026",
- "date": "December 23, 2026",
- "date_iso": "2026-12-23",
+ "date": "December 24, 2026",
+ "date_iso": "2026-12-24",
  "issue": 6,
- "generated_at": "2026-12-22T23:28:03.012265+00:00",
- "summary": "7 items collected in the past 7 days, 7 picks (Subscribing 6, Debut 1). Headline: Kunlun New Energy Materials Technology (Yichang) Co., Ltd. (03917).",
+ "generated_at": "2026-12-23T22:21:20.032841+00:00",
+ "summary": "7 items collected in the past 7 days, 7 picks (Upcoming 2, Subscribing 4, Debut 1). Headline: Kunlun New Energy Materials Technology (Yichang) Co., Ltd. (03917).",
  "items": [
   {
    "id": "984ed8f2b58bf43dfd5ab71de970d887a9f915a2",
@@ -16,9 +16,9 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-28T16:00:00+00:00",
    "en_title": "Kunlun New Energy Materials Technology (Yichang) Co., Ltd. (03917)",
-   "en_oneliner": "Lithium-battery electrolyte maker Kunlun New Materials opened subscriptions on 18 December at a fixed offer price of HK$9.03 per share, with a board lot of 500 shares and an entry fee of about HK$4,561; about 44.68 million H shares are on offer globally, subscriptions close at noon on 23 December and listing is on 29 December, with China Securities International and Ping An Securities (Hong Kong) as joint sponsors. Oversubscribed about 276.98 times.",
-   "category": "subscribing",
-   "category_label": "Subscribing",
+   "en_oneliner": "Lithium-battery electrolyte maker Kunlun New Materials opened subscriptions on 18 December at a fixed offer price of HK$9.03 per share, with a board lot of 500 shares and an entry fee of about HK$4,561; about 44.68 million H shares are on offer globally, subscriptions close at noon on 23 December and listing is on 29 December, with China Securities International and Ping An Securities (Hong Kong) as joint sponsors. Oversubscribed about 768.8 times.",
+   "category": "upcoming",
+   "category_label": "Upcoming",
    "tier": "T2",
    "tags": [
     "Subscription",
@@ -26,7 +26,7 @@
     "Offer price"
    ],
    "score": 95,
-   "reason": "Covers Subscription and Listing · Published within 6 hours",
+   "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
    "hot_score": 95.0,
@@ -41,9 +41,9 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-28T16:00:00+00:00",
    "en_title": "Alkaidsemi (Shanghai) Technologies Corporation (09875)",
-   "en_oneliner": "Power-device and audio-chip supplier Yaoxin Micro opened subscriptions on 18 December at HK$25.00-32.00 per share, with a board lot of 100 shares and an entry fee of about HK$3,232; about 18.94 million H shares are on offer globally, subscriptions close on 23 December and listing is on 29 December, with Huatai International and China Merchants Securities International as joint sponsors. Oversubscribed about 898.87 times.",
-   "category": "subscribing",
-   "category_label": "Subscribing",
+   "en_oneliner": "Power-device and audio-chip supplier Yaoxin Micro opened subscriptions on 18 December at HK$25.00-32.00 per share, with a board lot of 100 shares and an entry fee of about HK$3,232; about 18.94 million H shares are on offer globally, subscriptions close on 23 December and listing is on 29 December, with Huatai International and China Merchants Securities International as joint sponsors. Oversubscribed about 2135.32 times.",
+   "category": "upcoming",
+   "category_label": "Upcoming",
    "tier": "T2",
    "tags": [
     "Subscription",
@@ -51,7 +51,7 @@
     "Offer price"
    ],
    "score": 95,
-   "reason": "Covers Subscription and Listing · Published within 6 hours",
+   "reason": "Covers Listing and Offer price · Published within 6 hours",
    "is_new": false,
    "trend": "same",
    "hot_score": 95.0,
@@ -66,7 +66,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-29T16:00:00+00:00",
    "en_title": "Hefei Youibot Robotics Co., Ltd. (03671)",
-   "en_oneliner": "Mobile manipulation robot solutions provider Youibot opened subscriptions on 21 December under Chapter 18C at a fixed offer price of HK$16.20 per share, with a board lot of 200 shares and an entry fee of about HK$3,273; about 34.73 million H shares are on offer globally, subscriptions close on 24 December and listing is on 30 December, with CICC as sole sponsor. Oversubscribed about 46.01 times.",
+   "en_oneliner": "Mobile manipulation robot solutions provider Youibot opened subscriptions on 21 December under Chapter 18C at a fixed offer price of HK$16.20 per share, with a board lot of 200 shares and an entry fee of about HK$3,273; about 34.73 million H shares are on offer globally, subscriptions close on 24 December and listing is on 30 December, with CICC as sole sponsor. Oversubscribed about 181.72 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -91,7 +91,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-29T16:00:00+00:00",
    "en_title": "PRM Technology Co., Ltd. (03257)",
-   "en_oneliner": "Smart testing, measurement and control equipment maker PRM Technology opened subscriptions on 21 December at HK$26.31-36.83 per share, with a board lot of 100 shares and an entry fee of about HK$3,720; about 11.40 million H shares are on offer globally, subscriptions close on 24 December and listing is on 30 December, with CICC and SPDB International as joint sponsors. Oversubscribed about 5.09 times.",
+   "en_oneliner": "Smart testing, measurement and control equipment maker PRM Technology opened subscriptions on 21 December at HK$26.31-36.83 per share, with a board lot of 100 shares and an entry fee of about HK$3,720; about 11.40 million H shares are on offer globally, subscriptions close on 24 December and listing is on 30 December, with CICC and SPDB International as joint sponsors. Oversubscribed about 16.37 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -116,7 +116,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-29T16:00:00+00:00",
    "en_title": "Shenzhen CVA Innovation Co., Ltd. (06155)",
-   "en_oneliner": "Edge AI chip products provider CVA Innovation opened subscriptions on 21 December under Chapter 18C at a fixed offer price of HK$38.88 per share, with a board lot of 100 shares and an entry fee of about HK$3,927; about 11.60 million H shares are on offer globally, subscriptions close on 24 December and listing is on 30 December, with ABCI as sole sponsor. Oversubscribed about 438.43 times.",
+   "en_oneliner": "Edge AI chip products provider CVA Innovation opened subscriptions on 21 December under Chapter 18C at a fixed offer price of HK$38.88 per share, with a board lot of 100 shares and an entry fee of about HK$3,927; about 11.60 million H shares are on offer globally, subscriptions close on 24 December and listing is on 30 December, with ABCI as sole sponsor. Oversubscribed about 2467.29 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -141,7 +141,7 @@
    "source_id": "finkit-ipo",
    "published": "2026-12-29T16:00:00+00:00",
    "en_title": "XTX Technology Inc. (06678)",
-   "en_oneliner": "Fabless memory chip supplier XTX Technology opened subscriptions on 21 December at HK$34.40-51.40 per share, with a board lot of 100 shares and an entry fee of about HK$5,192; about 13.78 million H shares are on offer globally, subscriptions close on 24 December and listing is on 30 December, with GF Securities and CITIC Securities as joint sponsors. Oversubscribed about 15.38 times.",
+   "en_oneliner": "Fabless memory chip supplier XTX Technology opened subscriptions on 21 December at HK$34.40-51.40 per share, with a board lot of 100 shares and an entry fee of about HK$5,192; about 13.78 million H shares are on offer globally, subscriptions close on 24 December and listing is on 30 December, with GF Securities and CITIC Securities as joint sponsors. Oversubscribed about 34.6 times.",
    "category": "subscribing",
    "category_label": "Subscribing",
    "tier": "T2",
@@ -179,9 +179,9 @@
    "reason": "Covers Listing and Offer price · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 19.9,
+   "hot_score": 16.1,
    "prev_rank": 7,
-   "prev_hot_score": 20.0
+   "prev_hot_score": 16.6
   }
  ]
 }
