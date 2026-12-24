@@ -4407,6 +4407,46 @@ def main():
                 entry["summary_full"] = it["summary_full"]
             enrich_store_item(entry)
             history[it["id"]] = entry
+    # 手动补录条目分类推进：FinKit 未收录的新股不在新抓列表里，分类
+    # 不会被合并循环刷新——2026-12-24 四只（06155/03671/06678/03257）
+    # 正午已截止、次日仍显示「招股中」。按 summary 里的招股期/上市日/
+    # 暗盘日把存量条目分类向前推进；category_override 锁定的不动，
+    # 只向前、不倒退（与合并循环的生命周期规则一致）。
+    for _old in history.values():
+        if _old.get("category_override"):
+            continue
+        _sum = _old.get("summary") or ""
+        _mo = re.search(r"Offer open (\d{4}-\d{2}-\d{2}) to (\d{4}-\d{2}-\d{2})", _sum)
+        _ml = re.search(r"Listing date (\d{4}-\d{2}-\d{2})", _sum)
+        _mg = re.search(r"Grey market (\d{4}-\d{2}-\d{2})", _sum)
+        if not _ml:
+            continue
+        _listing = datetime.strptime(_ml.group(1), "%Y-%m-%d").date()
+        _grey = (datetime.strptime(_mg.group(1), "%Y-%m-%d").date()
+                 if _mg else None)
+        _today = now_cst.date()
+        if _grey == _today:
+            _cat = "grey-market"
+        elif _listing == _today:
+            _cat = "listed-today"
+        elif _listing < _today:
+            _cat = "debut"
+        elif _mo and _today > datetime.strptime(_mo.group(2), "%Y-%m-%d").date():
+            _cat = "upcoming"
+        elif _mo and _today == datetime.strptime(_mo.group(2), "%Y-%m-%d").date() \
+                and now_cst.hour >= 12:
+            # 官方截止为最后一天正午 12:00 CST
+            _cat = "upcoming"
+        else:
+            continue
+        _order = ("subscribing", "upcoming", "grey-market",
+                  "listed-today", "debut")
+        if _old.get("category") in _order and \
+                _order.index(_cat) > _order.index(_old["category"]):
+            print("category advance: %s %s -> %s"
+                  % (_old.get("title", "")[:40], _old["category"], _cat))
+            _old["category"] = _cat
+            _old["category_label"] = cat_label.get(_cat, _cat)
     # vbkr 倍数补挂手动补录条目：FinKit 未收录的新股（如 2026-12-18 的
     # 03917/09875）不在新抓列表里，fetch_ipo 内的 vbkr 回退挂不上，
     # 招股期内倍数会一直为空。这里按代码给招股中/即将上市的存量条目

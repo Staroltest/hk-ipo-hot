@@ -388,7 +388,7 @@ def verify_vbkr(finkit_items):
     return len(vbkr), matched, checked, extra
 
 
-def categorize(ipo, today):
+def categorize(ipo, today, now_cst=None):
     listing = ipo["listing"]
     grey = ipo.get("grey")
     if grey == today:
@@ -397,8 +397,17 @@ def categorize(ipo, today):
         return "listed-today"
     if listing and today - timedelta(days=7) < listing < today:
         return "debut"
+    # 公开发售官方截止为最后一天正午 12:00 CST（券商 eIPO 更早，
+    # 如華盛 10:00）；只按日期判断会让截止日下午到午夜仍显示
+    # 「招股中」（2026-12-24 四只已截止新股即如此）。now_cst
+    # 缺省时保持旧的纯日期行为。
+    _offer_open = True
+    if now_cst is not None and ipo.get("offer_end") == today \
+            and now_cst.hour >= 12:
+        _offer_open = False
     if ipo.get("offer_start") and ipo.get("offer_end") \
-            and ipo["offer_start"] <= today <= ipo["offer_end"]:
+            and ipo["offer_start"] <= today <= ipo["offer_end"] \
+            and _offer_open:
         return "subscribing"
     if listing and listing > today:
         return "upcoming"
@@ -552,7 +561,7 @@ def fetch_ipo_items(src, now):
     vrows, vmatched, vchecked, vextra = verify_vbkr(raw)
     items = []
     for ipo in raw:
-        cat = categorize(ipo, today)
+        cat = categorize(ipo, today, now.astimezone(CST))
         hkex_ok = bool(ipo["listing"]) and hkex_map.get(ipo["code"]) == ipo["listing"]
         pub = None
         if ipo["listing"]:
