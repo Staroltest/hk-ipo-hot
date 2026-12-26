@@ -207,6 +207,14 @@ def parse_finkit_list(body):
     return out
 
 
+GREY_DATE_OVERRIDES = {
+    "06155": date(2026, 12, 29),
+    "03671": date(2026, 12, 29),
+    "06678": date(2026, 12, 29),
+    "03257": date(2026, 12, 29),
+}  # vbkr 核实 2026-12-23；FinKit 未给暗盘日时兜底，不按上市日前一交易日盲推
+
+
 def fetch_grey_dates(items, today):
     """只对上市日在 [today, today+7] 的条目拉详情页取准确暗盘日。"""
     near = [it for it in items
@@ -234,6 +242,9 @@ def fetch_grey_dates(items, today):
                 it["grey"] = date.fromisoformat(m.group(1))
         except Exception:
             pass
+    for it in items:
+        if not it.get("grey") and it.get("code") in GREY_DATE_OVERRIDES:
+            it["grey"] = GREY_DATE_OVERRIDES[it["code"]]
     return items
 
 
