@@ -2,10 +2,10 @@
  "kind": "monthly",
  "key": "2026-12",
  "label": "December 2026",
- "date": "December 26, 2026",
- "date_iso": "2026-12-26",
+ "date": "December 27, 2026",
+ "date_iso": "2026-12-27",
  "issue": 2,
- "generated_at": "2026-12-25T23:27:45.740605+00:00",
+ "generated_at": "2026-12-26T22:21:29.288547+00:00",
  "summary": "13 items collected in the past 30 days, 10 picks (Upcoming 6, Debut 4). Headline: Kunlun New Energy Materials Technology (Yichang) Co., Ltd. (03917).",
  "items": [
   {
@@ -75,13 +75,13 @@
     "Listing",
     "Offer price"
    ],
-   "score": 90,
+   "score": 95,
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 90.0,
+   "hot_score": 95.0,
    "prev_rank": 3,
-   "prev_hot_score": 90.0
+   "prev_hot_score": 95.0
   },
   {
    "id": "7440ccc0431063d38274252230bac416e4679c05",
@@ -100,13 +100,13 @@
     "Listing",
     "Offer price"
    ],
-   "score": 90,
+   "score": 95,
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 90.0,
+   "hot_score": 95.0,
    "prev_rank": 4,
-   "prev_hot_score": 90.0
+   "prev_hot_score": 95.0
   },
   {
    "id": "032a8e45d9e53307f0e1c403b8609f2be1bc7abb",
@@ -125,13 +125,13 @@
     "Listing",
     "Offer price"
    ],
-   "score": 90,
+   "score": 95,
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 90.0,
+   "hot_score": 95.0,
    "prev_rank": 5,
-   "prev_hot_score": 90.0
+   "prev_hot_score": 95.0
   },
   {
    "id": "5a1fdae33befa72be8b4ea2ca6340a3ff5aa0121",
@@ -150,13 +150,13 @@
     "Listing",
     "Offer price"
    ],
-   "score": 90,
+   "score": 95,
    "reason": "Covers Subscription and Listing · Published within 6 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 90.0,
+   "hot_score": 95.0,
    "prev_rank": 6,
-   "prev_hot_score": 90.0
+   "prev_hot_score": 95.0
   },
   {
    "id": "bad33a893b94c69f933fd089b7691cb1d0bb5947",
