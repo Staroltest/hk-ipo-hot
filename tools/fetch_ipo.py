@@ -208,6 +208,8 @@ def parse_finkit_list(body):
 
 
 GREY_DATE_OVERRIDES = {
+    "09875": date(2026, 12, 28),
+    "03917": date(2026, 12, 28),
     "06155": date(2026, 12, 29),
     "03671": date(2026, 12, 29),
     "06678": date(2026, 12, 29),
